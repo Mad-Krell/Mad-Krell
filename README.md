@@ -39,3 +39,9 @@ I’m **Mad Krell**, a developer, designer, and operator. I’m the main develop
 </a>
 
 [YouTube ↗](https://www.youtube.com/@MadKrell)
+
+![Mad Krell’s neofetch workstation](./assets/site-neofetch.png)
+
+![The commit trail dashboard showing 6,099 contributions](./assets/site-commit-trail.png)
+
+![Mad Krell’s red wordmark](./assets/mad-krell-wordmark.png)
