@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="130" viewBox="0 0 1280 130" role="img" aria-label="Section 006 — Contact.">
+  <title>CONTACT &#47; 006</title>
+
+  <defs>
+    <linearGradient id="g6d" x1="1" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+    <linearGradient id="g6r" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E"/><stop offset="100%" stop-color="#C4150F"/>
+    </linearGradient>
+    <filter id="g6grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="g6grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g6grain)"/>
+    </pattern>
+    <!-- mirror of section 001: chamfers on the RIGHT end -->
+    <clipPath id="g6c"><path d="M40,20 H1136 L1160,44 V86 L1136,110 H40 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="130" fill="#0B0B0B"/>
+
+  <g clip-path="url(#g6c)">
+    <rect x="40" y="20" width="1120" height="90" fill="url(#g6d)"/>
+    <rect x="40" y="20" width="1120" height="90" fill="url(#g6grainP)" opacity=".15"/>
+
+    <!-- red index block on the RIGHT -->
+    <path d="M1040,20 H1136 L1160,44 V86 L1136,110 H1040 Z" fill="url(#g6r)"/>
+    <text class="g" x="1096" y="80" font-size="46" font-weight="700" fill="#0B0B0B" text-anchor="middle">06</text>
+
+    <text class="m t" x="78" y="52" fill="#E9E9E3">CONTACT</text>
+    <rect x="78" y="60" width="26" height="3" fill="#FF2B2B"/>
+    <text class="g" x="78" y="94" font-size="27" font-weight="700" fill="#F2F2EC">Contact&#8201;/&#8201;006</text>
+
+    <text class="m" x="420" y="60" font-size="9.5" letter-spacing="2.2" fill="#8C8C85">OPEN TO FIVEM RESOURCE WORK,</text>
+    <text class="m" x="420" y="76" font-size="9.5" letter-spacing="2.2" fill="#8C8C85">INTERFACE BUILDS AND BACKEND SYSTEMS.</text>
+
+    <g fill="#E9E9E3" opacity=".65">
+      <rect x="912" y="46" width="42" height="2"/><rect x="912" y="52" width="24" height="2"/>
+      <rect x="912" y="58" width="36" height="2"/><rect x="912" y="64" width="16" height="2"/>
+      <rect x="912" y="70" width="42" height="2"/><rect x="912" y="76" width="28" height="2"/>
+    </g>
+  </g>
+
+  <path d="M40,20 H1136 L1160,44 V86 L1136,110 H40 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".30"/>
+</svg>

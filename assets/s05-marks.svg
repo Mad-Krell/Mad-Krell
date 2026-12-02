@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Section 005 — Marks. GitHub achievements earned: Pull Shark times 4, Pair Extraordinaire times 4, Public Sponsor, Quickdraw, YOLO.">
+  <title>MARKS &#47; 005</title>
+
+  <defs>
+    <linearGradient id="g5d" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <filter id="g5grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="g5grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g5grain)"/>
+    </pattern>
+    <!-- chamfer: all four corners -->
+    <clipPath id="g5c"><path d="M84,30 H1116 L1160,74 V226 L1116,270 H84 L40,226 V74 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .t  { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .nm { font-size: 9px; letter-spacing: 1.8px; font-weight: 700; }
+      .mk { animation: mk 5s ease-in-out infinite; }
+      .d2 { animation-delay:.4s } .d3 { animation-delay:.8s } .d4 { animation-delay:1.2s } .d5 { animation-delay:1.6s }
+      @keyframes mk { 0%,100%{opacity:.75} 50%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .mk { animation:none; opacity:1 } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="300" fill="#0B0B0B"/>
+
+  <g clip-path="url(#g5c)">
+    <rect x="40" y="30" width="1120" height="240" fill="url(#g5d)"/>
+    <rect x="40" y="30" width="1120" height="240" fill="url(#g5grainP)" opacity=".16"/>
+
+    <!-- heading -->
+    <text class="m t" x="78" y="66" fill="#E9E9E3">MARKS</text>
+    <rect x="78" y="74" width="26" height="3" fill="#FF2B2B"/>
+    <text class="g" x="78" y="104" font-size="28" font-weight="700" fill="#F2F2EC">Marks&#8201;/&#8201;005</text>
+    <text class="m" x="1120" y="66" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">EARNED &#183; VERIFIABLE ON PROFILE</text>
+
+    <rect x="40" y="118" width="1120" height="1" fill="#E9E9E3" opacity=".14"/>
+
+    <!-- dividers -->
+    <g fill="#E9E9E3" opacity=".12">
+      <rect x="264" y="118" width="1" height="152"/>
+      <rect x="488" y="118" width="1" height="152"/>
+      <rect x="712" y="118" width="1" height="152"/>
+      <rect x="936" y="118" width="1" height="152"/>
+    </g>
+
+    <!-- 01 PULL SHARK x4 — filled triangle -->
+    <g class="mk">
+      <path d="M152,146 L166,170 L138,170 Z" fill="#FF2B2B"/>
+      <text class="g" x="152" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">&#215;4</text>
+      <text class="m nm" x="152" y="234" fill="#8C8C85" text-anchor="middle">PULL</text>
+      <text class="m nm" x="152" y="248" fill="#8C8C85" text-anchor="middle">SHARK</text>
+    </g>
+
+    <!-- 02 PAIR EXTRAORDINAIRE x4 — outline circle -->
+    <g class="mk d2">
+      <circle cx="376" cy="158" r="13" fill="none" stroke="#FF2B2B" stroke-width="3"/>
+      <text class="g" x="376" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">&#215;4</text>
+      <text class="m nm" x="376" y="234" fill="#8C8C85" text-anchor="middle">PAIR</text>
+      <text class="m nm" x="376" y="248" fill="#8C8C85" text-anchor="middle">EXTRAORDINAIRE</text>
+    </g>
+
+    <!-- 03 PUBLIC SPONSOR — filled square -->
+    <g class="mk d3">
+      <rect x="588" y="146" width="24" height="24" fill="#FF2B2B"/>
+      <text class="g" x="600" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">&#215;1</text>
+      <text class="m nm" x="600" y="234" fill="#8C8C85" text-anchor="middle">PUBLIC</text>
+      <text class="m nm" x="600" y="248" fill="#8C8C85" text-anchor="middle">SPONSOR</text>
+    </g>
+
+    <!-- 04 QUICKDRAW — outline diamond -->
+    <g class="mk d4">
+      <path d="M824,144 L838,158 L824,172 L810,158 Z" fill="none" stroke="#FF2B2B" stroke-width="3"/>
+      <text class="g" x="824" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">&#215;1</text>
+      <text class="m nm" x="824" y="234" fill="#8C8C85" text-anchor="middle">QUICK</text>
+      <text class="m nm" x="824" y="248" fill="#8C8C85" text-anchor="middle">DRAW</text>
+    </g>
+
+    <!-- 05 YOLO — filled hexagon -->
+    <g class="mk d5">
+      <path d="M1048,145 L1060,152 L1060,165 L1048,172 L1036,165 L1036,152 Z" fill="#FF2B2B"/>
+      <text class="g" x="1048" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">&#215;1</text>
+      <text class="m nm" x="1048" y="234" fill="#8C8C85" text-anchor="middle">YOLO</text>
+    </g>
+  </g>
+
+  <path d="M84,30 H1116 L1160,74 V226 L1116,270 H84 L40,226 V74 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".28"/>
+</svg>

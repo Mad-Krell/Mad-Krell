@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel.">
+  <title>STACK &#47; 003</title>
+
+  <defs>
+    <linearGradient id="g3d" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="g3r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3A2E"/><stop offset="100%" stop-color="#C4150F"/>
+    </linearGradient>
+    <filter id="g3grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="g3grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g3grain)"/>
+    </pattern>
+    <!-- chamfer: top-right + bottom-right -->
+    <clipPath id="g3c"><path d="M40,30 H1116 L1160,74 V366 L1116,410 H40 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .chip { font-size: 10px; letter-spacing: 2px; font-weight: 700; }
+      .sweep3 { animation: sw3 8s ease-in-out infinite; }
+      @keyframes sw3 { 0%,100%{opacity:0} 50%{opacity:.07} }
+      @media (prefers-reduced-motion: reduce) { .sweep3 { animation:none; opacity:.04 } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="440" fill="#0B0B0B"/>
+
+  <g clip-path="url(#g3c)">
+    <rect x="40" y="30" width="1120" height="380" fill="url(#g3d)"/>
+    <rect x="40" y="30" width="1120" height="380" fill="url(#g3grainP)" opacity=".16"/>
+    <rect class="sweep3" x="40" y="30" width="1120" height="380" fill="#FF2B2B"/>
+
+    <!-- watermark -->
+    <text class="g" x="1118" y="396" font-size="190" font-weight="700" fill="#E9E9E3" opacity=".05" text-anchor="end">03</text>
+
+    <!-- heading -->
+    <text class="m t" x="78" y="76" fill="#E9E9E3">STACK</text>
+    <rect x="78" y="84" width="26" height="3" fill="#FF2B2B"/>
+    <text class="g" x="78" y="122" font-size="34" font-weight="700" fill="#F2F2EC">Stack&#8201;/&#8201;003</text>
+
+    <text class="m" x="1120" y="76" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">WHAT IT IS BUILT WITH</text>
+
+    <!-- column divider -->
+    <rect x="236" y="146" width="1" height="238" fill="#E9E9E3" opacity=".14"/>
+
+    <!-- rows -->
+    <g>
+      <rect x="78" y="156" width="120" height="22" fill="url(#g3r)"/>
+      <text class="m chip" x="138" y="171" fill="#0B0B0B" text-anchor="middle">CORE</text>
+      <text class="m" x="268" y="172" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Lua&#8195;/&#8195;TypeScript&#8195;/&#8195;JavaScript&#8195;/&#8195;C#</text>
+      <rect x="78" y="192" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
+    </g>
+    <g>
+      <rect x="78" y="204" width="120" height="22" fill="url(#g3r)"/>
+      <text class="m chip" x="138" y="219" fill="#0B0B0B" text-anchor="middle">INTERFACE</text>
+      <text class="m" x="268" y="220" font-size="14" letter-spacing=".4px" fill="#E9E9E3">React&#8195;/&#8195;Vite&#8195;/&#8195;Tailwind&#8195;/&#8195;Sass&#8195;/&#8195;Figma</text>
+      <rect x="78" y="240" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
+    </g>
+    <g>
+      <rect x="78" y="252" width="120" height="22" fill="url(#g3r)"/>
+      <text class="m chip" x="138" y="267" fill="#0B0B0B" text-anchor="middle">BACKEND</text>
+      <text class="m" x="268" y="268" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Node.js&#8195;/&#8195;Express&#8195;/&#8195;MySQL&#8195;/&#8195;MariaDB&#8195;/&#8195;Redis</text>
+      <rect x="78" y="288" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
+    </g>
+    <g>
+      <rect x="78" y="300" width="120" height="22" fill="url(#g3r)"/>
+      <text class="m chip" x="138" y="315" fill="#0B0B0B" text-anchor="middle">FIVEM</text>
+      <text class="m" x="268" y="316" font-size="14" letter-spacing=".4px" fill="#E9E9E3">ESX&#8195;/&#8195;QBCore&#8195;/&#8195;Qbox&#8195;/&#8195;ox_lib&#8195;/&#8195;NUI</text>
+      <rect x="78" y="336" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
+    </g>
+    <g>
+      <rect x="78" y="348" width="120" height="22" fill="url(#g3r)"/>
+      <text class="m chip" x="138" y="363" fill="#0B0B0B" text-anchor="middle">OPS</text>
+      <text class="m" x="268" y="364" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Git&#8195;/&#8195;Docker&#8195;/&#8195;Linux&#8195;/&#8195;Cloudflare&#8195;/&#8195;Vercel</text>
+    </g>
+  </g>
+
+  <path d="M40,30 H1116 L1160,74 V366 L1116,410 H40 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".28"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Mad Krell — end of file, 2026.">
+  <title>END OF FILE</title>
+
+  <defs>
+    <linearGradient id="fd" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="fr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E"/><stop offset="100%" stop-color="#C4150F"/>
+    </linearGradient>
+    <filter id="fgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="fgrainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#fgrain)"/>
+    </pattern>
+    <filter id="fhalo" x="-35%" y="-60%" width="170%" height="220%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="fc"><path d="M72,22 H1196 L1240,66 V106 L1196,128 H40 V66 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .fb { animation: fb 6s ease-in-out infinite; }
+      @keyframes fb { 0%,100%{opacity:.32} 50%{opacity:.58} }
+      .ft { animation: ft 6s linear infinite; }
+      @keyframes ft { 0%{transform:translateX(-300px)} 100%{transform:translateX(1400px)} }
+      @media (prefers-reduced-motion: reduce) { .fb,.ft { animation:none } .fb { opacity:.44 } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="150" fill="#0B0B0B"/>
+  <path class="fb" d="M72,22 H1196 L1240,66 V106 L1196,128 H40 V66 Z" fill="#FF2B2B" filter="url(#fhalo)"/>
+
+  <g clip-path="url(#fc)">
+    <rect x="40" y="22" width="1200" height="106" fill="url(#fd)"/>
+    <rect x="40" y="22" width="1200" height="106" fill="url(#fgrainP)" opacity=".16"/>
+    <rect class="ft" x="0" y="22" width="150" height="106" fill="#FF2B2B" opacity=".08"/>
+
+    <path d="M40,66 L72,22 L168,22 L136,66 Z" fill="url(#fr)"/>
+
+    <text class="m" x="196" y="62" font-size="10" letter-spacing="2.4" font-weight="700" fill="#E9E9E3">MAD KRELL</text>
+    <text class="m" x="196" y="78" font-size="10" letter-spacing="2.4" font-weight="700" fill="#E9E9E3">END OF FILE</text>
+    <rect x="196" y="88" width="26" height="3" fill="#FF2B2B"/>
+
+    <text class="g" x="640" y="84" font-size="34" font-weight="700" letter-spacing="3" fill="#F2F2EC" text-anchor="middle">MK</text>
+
+    <text class="m" x="1084" y="62" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">CODE BUILDS WORLDS</text>
+    <text class="m" x="1084" y="78" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">2026</text>
+
+    <g fill="#E9E9E3" opacity=".7">
+      <rect x="1106" y="52" width="40" height="2"/><rect x="1106" y="58" width="22" height="2"/>
+      <rect x="1106" y="64" width="34" height="2"/><rect x="1106" y="70" width="16" height="2"/>
+      <rect x="1106" y="76" width="40" height="2"/><rect x="1106" y="82" width="28" height="2"/>
+    </g>
+  </g>
+
+  <path d="M72,22 H1196 L1240,66 V106 L1196,128 H40 V66 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".30"/>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Section 004 — Work. 01 madkrell.xyz, personal site and works archive, React and Vite, live. 02 FiveM resource suite, performance-first server resources with NUI front-ends, Lua TypeScript React, building. 03 unannounced, on hold.">
+  <title>WORK &#47; 004</title>
+
+  <defs>
+    <linearGradient id="g4l" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#EFEFEA"/><stop offset="100%" stop-color="#DBDBD4"/>
+    </linearGradient>
+    <linearGradient id="g4d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="g4r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3A2E"/><stop offset="100%" stop-color="#C4150F"/>
+    </linearGradient>
+    <filter id="g4grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="g4grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g4grain)"/>
+    </pattern>
+    <!-- chamfer: top-left + bottom-right -->
+    <clipPath id="g4c"><path d="M84,30 H1160 V366 L1116,410 H40 V74 Z"/></clipPath>
+    <clipPath id="g4head"><path d="M84,30 H1160 V118 H40 V74 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .pill { font-size: 9.5px; letter-spacing: 2px; font-weight: 700; }
+      .live { animation: lv 2.4s ease-in-out infinite; }
+      @keyframes lv { 0%,100%{opacity:1} 50%{opacity:.45} }
+      @media (prefers-reduced-motion: reduce) { .live { animation:none } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="440" fill="#0B0B0B"/>
+
+  <g clip-path="url(#g4c)">
+    <rect x="40" y="30" width="1120" height="380" fill="url(#g4l)"/>
+
+    <!-- dark heading strip -->
+    <g clip-path="url(#g4head)">
+      <rect x="40" y="30" width="1120" height="88" fill="url(#g4d)"/>
+      <rect x="40" y="30" width="1120" height="88" fill="url(#g4grainP)" opacity=".18"/>
+    </g>
+    <text class="m t" x="92" y="60" fill="#E9E9E3">WORK</text>
+    <rect x="92" y="68" width="26" height="3" fill="#FF2B2B"/>
+    <text class="g" x="92" y="104" font-size="30" font-weight="700" fill="#F2F2EC">Work&#8201;/&#8201;004</text>
+    <text class="m" x="1120" y="60" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">SELECTED &#8212; 3 OF N</text>
+    <g fill="#E9E9E3" opacity=".6">
+      <rect x="1060" y="78" width="60" height="2"/><rect x="1060" y="84" width="34" height="2"/>
+      <rect x="1060" y="90" width="48" height="2"/>
+    </g>
+
+    <!-- ROW 01 -->
+    <text class="g" x="92" y="176" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">01</text>
+    <text class="g" x="186" y="162" font-size="21" font-weight="700" fill="#0B0B0B">madkrell.xyz</text>
+    <text class="m" x="186" y="184" font-size="10.5" fill="#55554F">Personal site and works archive.</text>
+    <text class="m" x="648" y="170" font-size="10.5" letter-spacing="1.2px" fill="#55554F">React&#8195;/&#8195;Vite</text>
+    <rect class="live" x="918" y="152" width="130" height="24" fill="url(#g4r)"/>
+    <text class="m pill" x="983" y="168" fill="#0B0B0B" text-anchor="middle">LIVE</text>
+    <rect x="92" y="208" width="1028" height="1" fill="#0B0B0B" opacity=".16"/>
+
+    <!-- ROW 02 -->
+    <text class="g" x="92" y="276" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">02</text>
+    <text class="g" x="186" y="262" font-size="21" font-weight="700" fill="#0B0B0B">FiveM resource suite</text>
+    <text class="m" x="186" y="284" font-size="10.5" fill="#55554F">Performance-first server resources with NUI front-ends.</text>
+    <text class="m" x="648" y="270" font-size="10.5" letter-spacing="1.2px" fill="#55554F">Lua&#8195;/&#8195;TS&#8195;/&#8195;React</text>
+    <rect x="918" y="252" width="130" height="24" fill="#0B0B0B"/>
+    <text class="m pill" x="983" y="268" fill="#E9E9E3" text-anchor="middle">BUILDING</text>
+    <rect x="92" y="308" width="1028" height="1" fill="#0B0B0B" opacity=".16"/>
+
+    <!-- ROW 03 -->
+    <text class="g" x="92" y="376" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">03</text>
+    <text class="g" x="186" y="362" font-size="21" font-weight="700" fill="#0B0B0B" opacity=".55">???</text>
+    <text class="m" x="186" y="384" font-size="10.5" fill="#55554F">Unannounced.</text>
+    <text class="m" x="648" y="370" font-size="10.5" letter-spacing="1.2px" fill="#55554F">&#8212;</text>
+    <rect x="918" y="352" width="130" height="24" fill="none" stroke="#0B0B0B" stroke-opacity=".45"/>
+    <text class="m pill" x="983" y="368" fill="#55554F" text-anchor="middle">ON HOLD</text>
+  </g>
+
+  <path d="M84,30 H1160 V366 L1116,410 H40 V74 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".28"/>
+</svg>

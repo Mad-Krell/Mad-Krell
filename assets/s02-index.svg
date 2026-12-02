@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Section 002 — Index. Builds high-quality FiveM resources; creates modern and responsive UI; develops scalable backend systems; contributes to the FiveM community.">
+  <title>INDEX &#47; 002</title>
+
+  <defs>
+    <linearGradient id="g2d" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21"/><stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="g2l" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#EFEFEA"/><stop offset="100%" stop-color="#D8D8D1"/>
+    </linearGradient>
+    <linearGradient id="g2r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E"/><stop offset="100%" stop-color="#C4150F"/>
+    </linearGradient>
+    <filter id="g2grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <pattern id="g2grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g2grain)"/>
+    </pattern>
+    <!-- chamfer: top-right + bottom-left (distinct from the header) -->
+    <clipPath id="g2c"><path d="M40,30 H1116 L1160,74 V410 H84 L40,366 Z"/></clipPath>
+    <clipPath id="g2dark"><path d="M470,30 H1116 L1160,74 V410 H470 Z"/></clipPath>
+    <style>
+      .m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .row { animation: rowin 9s ease-in-out infinite; }
+      .r2 { animation-delay: .5s } .r3 { animation-delay: 1s } .r4 { animation-delay: 1.5s }
+      @keyframes rowin { 0%,8%{opacity:.45} 16%,100%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .row { animation:none; opacity:1 } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="440" fill="#0B0B0B"/>
+
+  <g clip-path="url(#g2c)">
+    <!-- light column LEFT, dark column RIGHT -->
+    <rect x="40" y="30" width="430" height="380" fill="url(#g2l)"/>
+    <rect x="470" y="30" width="690" height="380" fill="url(#g2d)"/>
+    <g clip-path="url(#g2dark)">
+      <rect x="470" y="30" width="690" height="380" fill="url(#g2grainP)" opacity=".16"/>
+    </g>
+
+    <!-- ===== LEFT (light) ===== -->
+    <text class="g" x="78" y="400" font-size="190" font-weight="700" fill="#0B0B0B" opacity=".07">02</text>
+
+    <text class="m t" x="78" y="82" fill="#0B0B0B">INDEX</text>
+    <rect x="78" y="90" width="26" height="3" fill="#FF2B2B"/>
+
+    <text class="g" x="78" y="150" font-size="38" font-weight="700" fill="#0B0B0B">Index&#8201;/&#8201;002</text>
+
+    <text class="m" x="78" y="186" font-size="10.5" fill="#55554F">Four things this account exists</text>
+    <text class="m" x="78" y="202" font-size="10.5" fill="#55554F">to do. Nothing else.</text>
+
+    <rect x="78" y="232" width="330" height="1" fill="#0B0B0B" opacity=".18"/>
+
+    <text class="m" x="78" y="256" font-size="9.5" letter-spacing="2.2" fill="#6E6E66">MAD KRELL</text>
+    <text class="m" x="78" y="272" font-size="9.5" letter-spacing="2.2" fill="#6E6E66">AREA 51&#8201;/&#8201;UTC+5:30</text>
+
+    <rect x="78" y="300" width="56" height="22" rx="11" fill="#0B0B0B"/>
+    <text class="m t" x="106" y="315" fill="#E9E9E3" text-anchor="middle">MK</text>
+
+    <!-- ===== RIGHT (dark) ===== -->
+    <text class="m t" x="1120" y="72" fill="#E9E9E3" text-anchor="end">2026</text>
+
+    <g class="row">
+      <text class="m t" x="520" y="124" fill="#FF2B2B">01</text>
+      <text class="g" x="572" y="126" font-size="19" font-weight="500" fill="#F2F2EC">Build high-quality FiveM resources</text>
+      <rect x="520" y="146" width="600" height="1" fill="#E9E9E3" opacity=".14"/>
+    </g>
+    <g class="row r2">
+      <text class="m t" x="520" y="198" fill="#FF2B2B">02</text>
+      <text class="g" x="572" y="200" font-size="19" font-weight="500" fill="#F2F2EC">Create modern and responsive UI</text>
+      <rect x="520" y="220" width="600" height="1" fill="#E9E9E3" opacity=".14"/>
+    </g>
+    <g class="row r3">
+      <text class="m t" x="520" y="272" fill="#FF2B2B">03</text>
+      <text class="g" x="572" y="274" font-size="19" font-weight="500" fill="#F2F2EC">Develop scalable backend systems</text>
+      <rect x="520" y="294" width="600" height="1" fill="#E9E9E3" opacity=".14"/>
+    </g>
+    <g class="row r4">
+      <text class="m t" x="520" y="346" fill="#FF2B2B">04</text>
+      <text class="g" x="572" y="348" font-size="19" font-weight="500" fill="#F2F2EC">Contribute to the FiveM community</text>
+    </g>
+
+    <!-- red corner wedge, bottom-right of the dark column -->
+    <path d="M1160,330 V410 H1080 Z" fill="url(#g2r)"/>
+
+    <g fill="#E9E9E3" opacity=".6">
+      <rect x="1064" y="104" width="56" height="2"/><rect x="1064" y="110" width="30" height="2"/>
+      <rect x="1064" y="116" width="46" height="2"/><rect x="1064" y="122" width="20" height="2"/>
+    </g>
+  </g>
+
+  <path d="M40,30 H1116 L1160,74 V410 H84 L40,366 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".28"/>
+</svg>
