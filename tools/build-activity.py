@@ -162,7 +162,7 @@ def build(days: list[dict], st: dict) -> str:
 
     stamp = esc(max(day["date"] for day in days if day["date"] <= date.today()).isoformat())
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Section 001 - Signal. {st['total']} contributions in the last 12 months, current streak {st['current']} days, longest streak {st['longest']} days, {st['active']} active days.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Section 001 - Signal. {st['total']:,} contributions in the last 12 months. Current streak: {st['current']} days. Longest streak: {st['longest']} days. {st['active']} active days.">
   <title>SIGNAL &#47; 001</title>
   <desc>Contribution calendar for {USER} through {stamp}.</desc>
 

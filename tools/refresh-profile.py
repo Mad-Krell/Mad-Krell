@@ -146,6 +146,8 @@ def render_marks(badges):
 def render_readme(readme, sources, panel, links):
     version = sha256(panel.encode("utf-8")).hexdigest()[:12]
     interactive = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/profile.svg?v={version}"
+    activity_label = ElementTree.fromstring(sources["s01-activity.svg"]).attrib["aria-label"]
+    tooltip = escape(activity_label.partition(". ")[2] or activity_label, quote=True)
     contacts = " · ".join(
         f'<a href="{escape(links[name], quote=True)}">{label}</a>'
         for name, label in CONTACT_LABELS.items()
@@ -156,7 +158,7 @@ def render_readme(readme, sources, panel, links):
     )
     content = f"""<div align="center">
 
-<a href="{interactive}"><img src="assets/profile.svg?v={version}" alt="Mad Krell’s profile. Open the interactive panel." width="100%" /></a>
+<a href="{interactive}"><img src="assets/profile.svg?v={version}" alt="Mad Krell’s profile. Open the interactive panel." title="{tooltip}" width="100%" /></a>
 
 <a href="{interactive}">Open interactive panel</a> · {contacts}
 
