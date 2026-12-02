@@ -153,7 +153,7 @@ def render_readme(readme, sources, panel, artwork):
     )
     content = f"""<div align="center">
 
-<sub><pre align="center">{artwork}</pre></sub>
+<pre align="center">{artwork}</pre>
 
 <a href="{interactive}">Open interactive panel</a>
 

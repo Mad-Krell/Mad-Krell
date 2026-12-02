@@ -12,7 +12,8 @@ from build_panel import (
 
 
 CALENDAR_ANCHOR = "#red-heatmap"
-ROW_HEIGHT = 14
+# GitHub's preformatted lines have a 17.25px minimum at the default size.
+ROW_HEIGHT = 18
 
 
 def asset_url(name, body):
@@ -67,7 +68,7 @@ def strip(first, end, color, *, height=ROW_HEIGHT, responsive=False):
 
 
 def label(svg, text, x, align="start"):
-    add(svg, "text", x=x, y=10, fill="#A6A6A2", **{
+    add(svg, "text", x=x, y=ROW_HEIGHT // 2 + 3, fill="#A6A6A2", **{
         "text-anchor": align, "font-size": "10.5", "font-family": "monospace",
     }).text = text
 
@@ -112,7 +113,7 @@ def render_github_panel(panel, sources, links, activity):
     label(legend, "LESS", legend_start - 8, "end")
     label(legend, "MORE", legend_start + len(activity.LEVELS) * 18 + 8)
     for index, color in enumerate(activity.LEVELS):
-        rect(legend, legend_start + index * 18, 2, 14, 10, fill=color)
+        rect(legend, legend_start + index * 18, (ROW_HEIGHT - 10) // 2, 14, 10, fill=color)
 
     activity_start = TOP + BANDS[0][3]
     activity_end = activity_start + BANDS[1][3]
