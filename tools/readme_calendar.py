@@ -66,14 +66,16 @@ def render_calendar(panel, activity_svg, activity):
         raise ValueError("The activity SVG has no contribution calendar cells.")
 
     max_col = max(column for column, _ in cells)
-    month_row = svg_image(LABEL_WIDTH + (max_col + 1) * CELL_SIZE, 15)
-    month_positions = {}
+    calendar_width = LABEL_WIDTH + (max_col + 1) * CELL_SIZE
+    month_row = svg_image(calendar_width, 15)
+    seen_months = set()
     for (column, _), (day, _, _) in sorted(cells.items()):
         key = (day.year, day.month)
-        if day.day <= 7 and key not in month_positions:
-            month_positions[key] = column
-            add(month_row, "text", x=LABEL_WIDTH + column * CELL_SIZE, y=11,
-                fill="#8C8C85", **{"font-size": 9, "font-family": "monospace"}).text = day.strftime("%b")
+        if day.day <= 7 and key not in seen_months:
+            seen_months.add(key)
+            x = LABEL_WIDTH + column * CELL_SIZE
+            add(month_row, "text", x=min(x, calendar_width - 18), y=11, fill="#8C8C85",
+                **{"font-size": 9, "font-family": "monospace"}).text = day.strftime("%b")
 
     activity_start = TOP + BANDS[0][3]
     activity_end = activity_start + BANDS[1][3]
@@ -100,7 +102,7 @@ def render_calendar(panel, activity_svg, activity):
         return f'<a href="{CALENDAR_ANCHOR}" tabindex="-1">{img}</a>'
 
     palette = "".join(square(f"heatmap-{level}.svg") for level in range(len(activity.LEVELS)))
-    months = image("heatmap-months.svg", "Contribution calendar months", width=LABEL_WIDTH + (max_col + 1) * CELL_SIZE, height=15)
+    months = image("heatmap-months.svg", "Contribution calendar months", width=calendar_width, height=15)
     lines = [f'<a id="red-heatmap" href="{CALENDAR_ANCHOR}" tabindex="-1">{months}</a>']
     for row, label in enumerate(("", "Mon", "", "Wed", "", "Fri", "")):
         tiles = []
