@@ -7,7 +7,7 @@ so neither can be made to match this profile's design system. GitHub publishes t
 calendar unauthenticated at /users/<name>/contributions, so we parse it and draw the
 panel ourselves.
 
-Refreshed daily by .github/workflows/activity.yml.
+Refreshed by .github/workflows/activity.yml.
 """
 
 from __future__ import annotations
@@ -39,7 +39,7 @@ MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN",
 def fetch(user: str) -> str:
     req = urllib.request.Request(
         f"https://github.com/users/{user}/contributions",
-        headers={"User-Agent": "profile-readme-activity-builder"},
+        headers={"User-Agent": "profile-readme-activity-builder", "Cache-Control": "no-cache"},
     )
     with urllib.request.urlopen(req, timeout=45) as r:
         return r.read().decode("utf-8", "replace")
@@ -48,7 +48,7 @@ def fetch(user: str) -> str:
 def parse(html: str) -> list[dict]:
     """Return one record per day: row, col, date, level, count."""
     counts = {
-        cid: (0 if txt.lstrip().lower().startswith("no") else int(re.match(r"\d+", txt.strip()).group()))
+        cid: (0 if txt.lstrip().lower().startswith("no") else int(re.match(r"[\d,]+", txt.strip()).group().replace(",", "")))
         for cid, txt in re.findall(
             r'<tool-tip[^>]*for="(contribution-day-component-\d+-\d+)"[^>]*>([^<]*)</tool-tip>', html
         )
@@ -61,12 +61,14 @@ def parse(html: str) -> list[dict]:
         cid = re.search(r'id="(contribution-day-component-(\d+)-(\d+))"', td)
         if not (d and lvl and cid):
             continue
+        if cid.group(1) not in counts:
+            raise SystemExit(f"missing contribution count for {d.group(1)}")
         days.append({
             "date": datetime.strptime(d.group(1), "%Y-%m-%d").date(),
             "level": int(lvl.group(1)),
             "row": int(cid.group(2)),
             "col": int(cid.group(3)),
-            "count": counts.get(cid.group(1), 0),
+            "count": counts[cid.group(1)],
         })
     if not days:
         raise SystemExit("no contribution cells parsed — GitHub markup may have changed")
@@ -157,11 +159,11 @@ def build(days: list[dict], st: dict) -> str:
         for x in (352, 592, 832)
     )
 
-    stamp = esc(date.today().strftime("%Y-%m-%d"))
+    stamp = esc(max(day["date"] for day in days if day["date"] <= date.today()).isoformat())
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Section 001 - Signal. {st['total']} contributions in the last 12 months, current streak {st['current']} days, longest streak {st['longest']} days, {st['active']} active days.">
   <title>SIGNAL &#47; 001</title>
-  <desc>Contribution calendar for {USER}, generated {stamp}.</desc>
+  <desc>Contribution calendar for {USER} through {stamp}.</desc>
 
   <defs>
     <linearGradient id="a1d" x1="0" y1="0" x2="0.6" y2="1">
@@ -206,8 +208,8 @@ def build(days: list[dict], st: dict) -> str:
     <text class="g" x="236" y="104" font-size="30" font-weight="700" fill="#F2F2EC">Signal&#8201;/&#8201;001</text>
 
     <circle class="live" cx="1000" cy="54" r="4" fill="{RED}"/>
-    <text class="m lab" x="1014" y="58">REBUILT DAILY</text>
-    <text class="m lab" x="1120" y="86" text-anchor="end">LAST SYNC {stamp}</text>
+    <text class="m lab" x="1014" y="58">5 MIN CHECKS</text>
+    <text class="m lab" x="1120" y="86" text-anchor="end">THROUGH {stamp}</text>
 
     <rect x="40" y="126" width="1120" height="1" fill="{PAPER}" opacity=".14"/>
 
@@ -233,7 +235,7 @@ def build(days: list[dict], st: dict) -> str:
 def main() -> int:
     days = parse(fetch(USER))
     st = stats(days)
-    with open(OUT, "w", encoding="utf-8") as f:
+    with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write(build(days, st))
     print(f"{OUT}: {st['total']:,} contributions, current {st['current']}, "
           f"longest {st['longest']}, active {st['active']}")

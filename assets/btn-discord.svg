@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-label="Discord">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-label="Discord — AL Scripts">
   <title>DISCORD</title>
   <defs>
     <linearGradient id="bdd" x1="0" y1="0" x2="0.7" y2="1">
@@ -14,7 +14,7 @@
     <rect width="300" height="80" fill="url(#bdd)"/>
     <rect width="7" height="80" fill="#FF2B2B"/>
     <text class="g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#F2F2EC">DISCORD</text>
-    <text class="m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#8C8C85">DIRECT MESSAGE</text>
+    <text class="m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#8C8C85">AL SCRIPTS</text>
     <path d="M258,28 l10,10 -10,10" fill="none" stroke="#FF2B2B" stroke-width="2.6"/>
   </g>
   <path d="M0,0 H300 V56 L276,80 H0 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".25"/>

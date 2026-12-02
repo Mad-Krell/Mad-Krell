@@ -52,31 +52,31 @@
     <g>
       <rect x="78" y="156" width="120" height="22" fill="url(#g3r)"/>
       <text class="m chip" x="138" y="171" fill="#0B0B0B" text-anchor="middle">CORE</text>
-      <text class="m" x="268" y="172" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Lua&#8195;/&#8195;TypeScript&#8195;/&#8195;JavaScript&#8195;/&#8195;C#</text>
+      <text class="m" x="268" y="172" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Lua / TypeScript / JavaScript / C#</text>
       <rect x="78" y="192" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
     </g>
     <g>
       <rect x="78" y="204" width="120" height="22" fill="url(#g3r)"/>
       <text class="m chip" x="138" y="219" fill="#0B0B0B" text-anchor="middle">INTERFACE</text>
-      <text class="m" x="268" y="220" font-size="14" letter-spacing=".4px" fill="#E9E9E3">React&#8195;/&#8195;Vite&#8195;/&#8195;Tailwind&#8195;/&#8195;Sass&#8195;/&#8195;Figma</text>
+      <text class="m" x="268" y="220" font-size="14" letter-spacing=".4px" fill="#E9E9E3">React / Vite / Tailwind / Sass / Figma</text>
       <rect x="78" y="240" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
     </g>
     <g>
       <rect x="78" y="252" width="120" height="22" fill="url(#g3r)"/>
       <text class="m chip" x="138" y="267" fill="#0B0B0B" text-anchor="middle">BACKEND</text>
-      <text class="m" x="268" y="268" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Node.js&#8195;/&#8195;Express&#8195;/&#8195;MySQL&#8195;/&#8195;MariaDB&#8195;/&#8195;Redis</text>
+      <text class="m" x="268" y="268" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Node.js / Express / MySQL / MariaDB / Redis</text>
       <rect x="78" y="288" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
     </g>
     <g>
       <rect x="78" y="300" width="120" height="22" fill="url(#g3r)"/>
       <text class="m chip" x="138" y="315" fill="#0B0B0B" text-anchor="middle">FIVEM</text>
-      <text class="m" x="268" y="316" font-size="14" letter-spacing=".4px" fill="#E9E9E3">ESX&#8195;/&#8195;QBCore&#8195;/&#8195;Qbox&#8195;/&#8195;ox_lib&#8195;/&#8195;NUI</text>
+      <text class="m" x="268" y="316" font-size="14" letter-spacing=".4px" fill="#E9E9E3">ESX / QBCore / Qbox / ox_lib / NUI</text>
       <rect x="78" y="336" width="1042" height="1" fill="#E9E9E3" opacity=".10"/>
     </g>
     <g>
       <rect x="78" y="348" width="120" height="22" fill="url(#g3r)"/>
       <text class="m chip" x="138" y="363" fill="#0B0B0B" text-anchor="middle">OPS</text>
-      <text class="m" x="268" y="364" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Git&#8195;/&#8195;Docker&#8195;/&#8195;Linux&#8195;/&#8195;Cloudflare&#8195;/&#8195;Vercel</text>
+      <text class="m" x="268" y="364" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Git / Docker / Linux / Cloudflare / Vercel</text>
     </g>
   </g>
 

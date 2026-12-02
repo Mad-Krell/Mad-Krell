@@ -1,28 +1,27 @@
-name: Rebuild activity panel
-
-# Redraws assets/s01-activity.svg from the public contribution calendar.
-# The panel is generated rather than pulled from a hosted service so it matches
-# the profile's design system; this workflow is what keeps it current.
+name: Refresh profile data
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # daily, 02:17 UTC
-  workflow_dispatch:        # manual run from the Actions tab
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
   push:
     paths:
       - tools/build-activity.py
+      - tools/refresh-profile.py
+      - profile-data.json
       - .github/workflows/activity.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: activity
-  cancel-in-progress: true
+  group: profile-refresh
+  cancel-in-progress: false
 
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
 
@@ -30,17 +29,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Rebuild panel
-        run: python tools/build-activity.py
+      - name: Refresh profile and contribution heatmap
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/refresh-profile.py
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/s01-activity.svg; then
+          if git diff --quiet -- README.md assets; then
             echo "No change."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/s01-activity.svg
-          git commit -m "chore: rebuild activity panel"
+          git add README.md assets
+          git commit -m "Refresh profile data"
           git push

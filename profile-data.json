@@ -1,0 +1,13 @@
+{
+  "stack": {
+    "Core": ["Lua", "TypeScript", "JavaScript", "C#"],
+    "Interface": ["React", "Vite", "Tailwind", "Sass", "Figma"],
+    "Backend": ["Node.js", "Express", "MySQL", "MariaDB", "Redis"],
+    "FiveM": ["ESX", "QBCore", "Qbox", "ox_lib", "NUI"],
+    "Ops": ["Git", "Docker", "Linux", "Cloudflare", "Vercel"]
+  },
+  "contact": [
+    "Open to FiveM resource work,",
+    "interface builds and backend systems."
+  ]
+}
