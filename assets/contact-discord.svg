@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="450 0 300 104" preserveAspectRatio="none"><rect x="0" y="0" width="1200" height="104" fill="#0B0B0B" /><rect x="40" y="0" width="1120" height="104" fill="#131316" /><path d="M40,0 V104" stroke="#FF2B2B" stroke-width="1.5" stroke-opacity=".48" /><path d="M1160,0 V104" stroke="#FF2B2B" stroke-width="1.5" stroke-opacity=".48" /><g transform="translate(450 12)"><g clip-path="url(#bdc)">
+    <rect width="300" height="80" fill="url(#bdd)" />
+    <rect width="7" height="80" fill="#FF2B2B" />
+    <text class="btn-discord-g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#F2F2EC">DISCORD</text>
+    <text class="btn-discord-m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#8C8C85">AL SCRIPTS</text>
+    <path d="M258,28 l10,10 -10,10" fill="none" stroke="#FF2B2B" stroke-width="2.6" />
+  </g>
+  </g><defs><linearGradient id="bdd" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" /><stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <clipPath id="bdc"><path d="M0,0 H300 V56 L276,80 H0 Z" /></clipPath>
+    <style>
+      .btn-discord-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+      .btn-discord-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+    </style>
+  </defs></svg>

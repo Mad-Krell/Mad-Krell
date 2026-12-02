@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="104" viewBox="118 0 300 104" preserveAspectRatio="none"><rect x="0" y="0" width="1200" height="104" fill="#0B0B0B" /><rect x="40" y="0" width="1120" height="104" fill="#131316" /><path d="M40,0 V104" stroke="#FF2B2B" stroke-width="1.5" stroke-opacity=".48" /><path d="M1160,0 V104" stroke="#FF2B2B" stroke-width="1.5" stroke-opacity=".48" /><g transform="translate(118 12)"><g clip-path="url(#bwc)">
+    <rect width="300" height="80" fill="url(#bwr)" />
+    <rect width="7" height="80" fill="#0B0B0B" />
+    <text class="btn-web-g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#0B0B0B">WEBSITE</text>
+    <text class="btn-web-m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#0B0B0B" opacity=".75">MADKRELL.XYZ</text>
+    <path d="M258,28 l10,10 -10,10" fill="none" stroke="#0B0B0B" stroke-width="2.6" />
+  </g>
+</g><defs><linearGradient id="bwr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" /><stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <clipPath id="bwc"><path d="M0,0 H300 V56 L276,80 H0 Z" /></clipPath>
+    <style>
+      .btn-web-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+      .btn-web-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+    </style>
+  </defs></svg>

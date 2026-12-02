@@ -23,6 +23,10 @@ CONTACTS = (
     ("btn-mail.svg", "bmc"),
 )
 ARTWORK = tuple(name for name, *_ in BANDS) + tuple(name for name, _ in CONTACTS) + ("footer.svg",)
+BUTTON_LEFT, BUTTON_WIDTH, BUTTON_GUTTER, BUTTONS_HEIGHT = 118, 300, 32, 104
+BUTTONS_TOP = TOP + sum(band[3] for band in BANDS)
+BUTTONS_BACKGROUND = "#131316"
+FOOTER_HEIGHT = 106
 
 
 def tag(name):
@@ -65,8 +69,7 @@ def artwork(svg, key, clip, defs, keep_clip=False):
 
 
 def build_panel(sources, links):
-    buttons_height, footer_height = 104, 106
-    bottom = TOP + sum(band[3] for band in BANDS) + buttons_height + footer_height
+    bottom = BUTTONS_TOP + BUTTONS_HEIGHT + FOOTER_HEIGHT
     height = bottom + TOP
     outline = (
         f"M68,{TOP} H1132 L{RIGHT},48 V{bottom - 28} L1132,{bottom} "
@@ -107,17 +110,17 @@ def build_panel(sources, links):
             rect(canvas, LEFT, y, RIGHT - LEFT, 1, fill="#F2F2EC", opacity=".22")
         y += band_height
 
-    rect(canvas, LEFT, y, RIGHT - LEFT, buttons_height, fill="#131316")
+    rect(canvas, LEFT, y, RIGHT - LEFT, BUTTONS_HEIGHT, fill=BUTTONS_BACKGROUND)
     for index, (name, clip_id) in enumerate(CONTACTS):
+        x, top = BUTTON_LEFT + index * (BUTTON_WIDTH + BUTTON_GUTTER), y + 12
         button = add(canvas, "a", href=links[name], **{"class": "contact-button"})
         add(button, "title").text = ET.fromstring(sources[name]).attrib["aria-label"]
-        shape = add(button, "g", transform=f"translate({118 + index * 332} {y + 12})")
+        shape = add(button, "g", transform=f"translate({x} {top})")
         shape.append(artwork(sources[name], name, clip_id, defs, keep_clip=True))
-        x, top = 118 + index * 332, y + 12
         add(button, "path", d=f"M{x},{top} h300 v56 l-24,24 h-276 Z",
             fill="#FFFFFF", **{"fill-opacity": ".12", "stroke": "#FF5656",
                               "stroke-width": "3", "class": "button-focus"})
-    y += buttons_height
+    y += BUTTONS_HEIGHT
 
     footer = add(canvas, "g", transform=f"translate(0 {y - 22})")
     footer.append(artwork(sources["footer.svg"], "footer.svg", "fc", defs))

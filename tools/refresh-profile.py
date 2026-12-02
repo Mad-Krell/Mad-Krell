@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 from build_panel import ARTWORK, build_panel
-from readme_calendar import render_calendar
+from readme_calendar import render_github_panel
 
 activity = import_module("build-activity")
 USER = activity.USER
@@ -144,25 +144,18 @@ def render_marks(badges):
     return update_svg("s05-marks.svg", fields, f"Section 005 — Marks. GitHub achievements: {label}.")
 
 
-def render_readme(readme, sources, panel, links, artwork):
+def render_readme(readme, sources, panel, artwork):
     version = sha256(panel.encode("utf-8")).hexdigest()[:12]
     interactive = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/profile.svg?v={version}"
-    top, calendar, bottom = artwork
-    contacts = " · ".join(
-        f'<a href="{escape(links[name], quote=True)}">{label}</a>'
-        for name, label in CONTACT_LABELS.items()
-    )
     screen_reader_copy = "\n".join(
         f'<p>{escape(ElementTree.fromstring(sources[name]).attrib["aria-label"])}</p>'
         for name in ARTWORK if not name.startswith("btn-")
     )
     content = f"""<div align="center">
 
-<pre align="center">{top}
-{calendar}
-{bottom}</pre>
+<sub><pre align="center">{artwork}</pre></sub>
 
-<a href="{interactive}">Open interactive panel</a> · {contacts}
+<a href="{interactive}">Open interactive panel</a>
 
 </div>
 
@@ -183,10 +176,12 @@ def main():
     svg = {}
     readme_path = ROOT / "README.md"
     readme = readme_path.read_text(encoding="utf-8")
-    links = {
-        name: unescape(re.search(rf'<a href="([^"]+)">{label}</a>', readme)[1])
-        for name, label in CONTACT_LABELS.items()
-    }
+    links = {}
+    for name, label in CONTACT_LABELS.items():
+        asset = re.escape(name.replace("btn-", "contact-"))
+        previous = re.search(rf'<a href="([^"]+)">(?:{label}</a>|<img src="assets/{asset}\?)', readme)
+        if previous:
+            links[name] = unescape(previous[1])
     sources = {
         "activity": lambda: activity.parse(activity.fetch(USER)),
         "profile": lambda: json.loads(request(f"https://api.github.com/users/{USER}")),
@@ -254,8 +249,8 @@ def main():
         for name in ARTWORK
     }
     panel = build_panel(sources, links)
-    top, calendar, bottom, calendar_assets = render_calendar(panel, sources["s01-activity.svg"], activity)
-    readme = render_readme(readme, sources, panel, links, (top, calendar, bottom))
+    artwork, calendar_assets = render_github_panel(panel, sources, links, activity)
+    readme = render_readme(readme, sources, panel, artwork)
     svg["profile.svg"] = panel
     svg.update(calendar_assets)
     for name, body in svg.items():

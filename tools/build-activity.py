@@ -219,6 +219,7 @@ def build(days: list[dict], st: dict) -> str:
     {rules}
 
     <rect x="40" y="214" width="1120" height="216" fill="{CALENDAR_BACKGROUND}"/>
+    <rect x="40" y="214" width="1120" height="216" fill="url(#a1gP)" opacity=".10"/>
     <rect x="40" y="214" width="1120" height="1" fill="{PAPER}" opacity=".14"/>
 
     {months_svg}

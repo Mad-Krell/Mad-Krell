@@ -1,0 +1,592 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="profile-title profile-desc" width="1200" height="1470" viewBox="0 800 1200 1470" role="group">
+  <title id="profile-title">Mad Krell — Profile</title>
+  <desc id="profile-desc">Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 001 - Signal. 6,246 contributions in the last 12 months. Current streak: 15 days. Longest streak: 54 days. 127 active days. Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel. Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE. Section 005 — Marks. GitHub achievements: Pull Shark ×4, Pair Extraordinaire ×4, Public Sponsor, Quickdraw, YOLO. Section 006 — Contact. Open to FiveM resource work, interface builds and backend systems. Mad Krell — end of file, 2026.</desc>
+  <defs>
+    <clipPath id="profile-outline">
+      <path d="M68,20 H1132 L1160,48 V2452 L1132,2480 H68 L40,2452 V48 Z" />
+    </clipPath>
+    <style>
+:root { width:100%; height:auto; max-width:1200px; margin-inline:auto; display:block; background:#0B0B0B }
+.band-glow,.button-focus { opacity:0; pointer-events:none; transition:opacity .18s ease-out }
+.profile-band:hover &gt; .band-glow { opacity:.11 }
+.heatmap-cell:hover { stroke:#FFE6E6; stroke-width:1.5 }
+.contact-button { cursor:pointer }
+.contact-button:hover &gt; .button-focus,.contact-button:focus-visible &gt; .button-focus { opacity:1 }
+.frame { pointer-events:none }
+@media (prefers-reduced-motion:reduce) {
+  .band-glow,.button-focus { transition:none }
+}
+</style>
+    <linearGradient id="hd" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="60%" stop-color="#141418" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFEFEA" />
+      <stop offset="100%" stop-color="#DCDCD5" />
+    </linearGradient>
+    <linearGradient id="hr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="hgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="hgrainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#hgrain)" />
+    </pattern>
+    <filter id="hhalo" x="-35%" y="-45%" width="170%" height="190%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+    <filter id="hglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="hcard">
+      <path d="M84,30 H1116 L1160,74 V366 L1116,410 H40 V74 Z" />
+    </clipPath>
+    <clipPath id="hdarkc">
+      <path d="M84,30 H1116 L1160,74 V258 H40 V74 Z" />
+    </clipPath>
+    <style>
+      .header-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .header-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .header-tag  { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .header-tiny { font-size: 9.5px; letter-spacing: 2.2px; }
+
+      .header-breathe { animation: header-breathe 6s ease-in-out infinite; }
+      @keyframes header-breathe { 0%,100%{opacity:.40} 50%{opacity:.70} }
+      .header-scan { animation: header-scan 7s linear infinite; }
+      @keyframes header-scan { 0%{transform:translateX(-420px)} 100%{transform:translateX(1500px)} }
+      .header-tick { animation: header-tick 4s steps(1,end) infinite; }
+      @keyframes header-tick { 0%,70%{opacity:.8} 71%,78%{opacity:.25} 79%,100%{opacity:.8} }
+      .header-spin { animation: header-spin 18s linear infinite; transform-origin: 600px 72px; }
+      @keyframes header-spin { to { transform: rotate(360deg); } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .header-breathe,.header-scan,.header-tick,.header-spin { animation: none; }
+        .header-breathe { opacity: .54; }
+      }
+    </style>
+    <linearGradient id="a1d" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="a1r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="a1g" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="a1gP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#a1g)" />
+    </pattern>
+    <clipPath id="a1c">
+      <path d="M84,30 H1116 L1160,74 V430 H40 V74 Z" />
+    </clipPath>
+    <style>
+      .s01-activity-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s01-activity-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s01-activity-t   { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .s01-activity-lab { font-size: 9px; letter-spacing: 1.8px; fill: #8C8C85; }
+      .s01-activity-num { font-size: 40px; font-weight: 700; }
+      .s01-activity-live { animation: s01-activity-lv 2.6s ease-in-out infinite; }
+      @keyframes s01-activity-lv { 0%,100%{opacity:1} 50%{opacity:.4} }
+      @media (prefers-reduced-motion: reduce) { .s01-activity-live { animation:none } }
+    </style>
+    <linearGradient id="g2d" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="g2l" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#EFEFEA" />
+      <stop offset="100%" stop-color="#D8D8D1" />
+    </linearGradient>
+    <linearGradient id="g2r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="g2grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="g2grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g2grain)" />
+    </pattern>
+    <clipPath id="g2c">
+      <path d="M40,30 H1116 L1160,74 V410 H84 L40,366 Z" />
+    </clipPath>
+    <clipPath id="g2dark">
+      <path d="M470,30 H1116 L1160,74 V410 H470 Z" />
+    </clipPath>
+    <style>
+      .s02-index-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s02-index-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s02-index-t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .s02-index-row { animation: s02-index-rowin 9s ease-in-out infinite; }
+      .s02-index-r2 { animation-delay: .5s } .s02-index-r3 { animation-delay: 1s } .s02-index-r4 { animation-delay: 1.5s }
+      @keyframes s02-index-rowin { 0%,8%{opacity:.45} 16%,100%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .s02-index-row { animation:none; opacity:1 } }
+    </style>
+    <linearGradient id="g3d" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="g3r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="g3grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="g3grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g3grain)" />
+    </pattern>
+    <clipPath id="g3c">
+      <path d="M40,30 H1116 L1160,74 V366 L1116,410 H40 Z" />
+    </clipPath>
+    <style>
+      .s03-stack-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s03-stack-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s03-stack-t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .s03-stack-chip { font-size: 10px; letter-spacing: 2px; font-weight: 700; }
+      .s03-stack-sweep3 { animation: s03-stack-sw3 8s ease-in-out infinite; }
+      @keyframes s03-stack-sw3 { 0%,100%{opacity:0} 50%{opacity:.07} }
+      @media (prefers-reduced-motion: reduce) { .s03-stack-sweep3 { animation:none; opacity:.04 } }
+    </style>
+    <linearGradient id="g4l" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#EFEFEA" />
+      <stop offset="100%" stop-color="#DBDBD4" />
+    </linearGradient>
+    <linearGradient id="g4d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="g4r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="g4grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="g4grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g4grain)" />
+    </pattern>
+    <clipPath id="g4c">
+      <path d="M84,30 H1160 V366 L1116,410 H40 V74 Z" />
+    </clipPath>
+    <clipPath id="g4head">
+      <path d="M84,30 H1160 V118 H40 V74 Z" />
+    </clipPath>
+    <style>
+      .s04-work-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s04-work-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s04-work-t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .s04-work-pill { font-size: 9.5px; letter-spacing: 2px; font-weight: 700; }
+      .s04-work-live { animation: s04-work-lv 2.4s ease-in-out infinite; }
+      @keyframes s04-work-lv { 0%,100%{opacity:1} 50%{opacity:.45} }
+      @media (prefers-reduced-motion: reduce) { .s04-work-live { animation:none } }
+    </style>
+    <linearGradient id="g5d" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <filter id="g5grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="g5grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g5grain)" />
+    </pattern>
+    <clipPath id="g5c">
+      <path d="M84,30 H1116 L1160,74 V226 L1116,270 H84 L40,226 V74 Z" />
+    </clipPath>
+    <style>
+      .s05-marks-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s05-marks-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s05-marks-t  { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+      .s05-marks-nm { font-size: 9px; letter-spacing: 1.8px; font-weight: 700; }
+      .s05-marks-mk { animation: s05-marks-mk 5s ease-in-out infinite; }
+      .s05-marks-d2 { animation-delay:.4s } .s05-marks-d3 { animation-delay:.8s } .s05-marks-d4 { animation-delay:1.2s } .s05-marks-d5 { animation-delay:1.6s }
+      @keyframes s05-marks-mk { 0%,100%{opacity:.75} 50%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .s05-marks-mk { animation:none; opacity:1 } }
+    </style>
+    <linearGradient id="g6d" x1="1" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0E0E12" />
+    </linearGradient>
+    <linearGradient id="g6r" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="g6grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="g6grainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#g6grain)" />
+    </pattern>
+    <clipPath id="g6c">
+      <path d="M40,20 H1136 L1160,44 V86 L1136,110 H40 Z" />
+    </clipPath>
+    <style>
+      .s06-contact-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .s06-contact-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .s06-contact-t { font-size: 10px; letter-spacing: 2.4px; font-weight: 700; }
+    </style>
+    <linearGradient id="bwr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <clipPath id="bwc">
+      <path d="M0,0 H300 V56 L276,80 H0 Z" />
+    </clipPath>
+    <style>
+      .btn-web-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+      .btn-web-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+    </style>
+    <linearGradient id="bdd" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <clipPath id="bdc">
+      <path d="M0,0 H300 V56 L276,80 H0 Z" />
+    </clipPath>
+    <style>
+      .btn-discord-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+      .btn-discord-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+    </style>
+    <linearGradient id="bmd" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <clipPath id="bmc">
+      <path d="M0,0 H300 V56 L276,80 H0 Z" />
+    </clipPath>
+    <style>
+      .btn-mail-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+      .btn-mail-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+    </style>
+    <linearGradient id="fd" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#1C1C21" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <linearGradient id="fr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3A2E" />
+      <stop offset="100%" stop-color="#C4150F" />
+    </linearGradient>
+    <filter id="fgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="saturate" values="0" />
+    </filter>
+    <pattern id="fgrainP" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" filter="url(#fgrain)" />
+    </pattern>
+    <filter id="fhalo" x="-35%" y="-60%" width="170%" height="220%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+    <clipPath id="fc">
+      <path d="M72,22 H1196 L1240,66 V106 L1196,128 H40 V66 Z" />
+    </clipPath>
+    <style>
+      .footer-m { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace; }
+      .footer-g { font-family: "Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif; }
+      .footer-fb { animation: footer-fb 6s ease-in-out infinite; }
+      @keyframes footer-fb { 0%,100%{opacity:.32} 50%{opacity:.58} }
+      .footer-ft { animation: footer-ft 6s linear infinite; }
+      @keyframes footer-ft { 0%{transform:translateX(-300px)} 100%{transform:translateX(1400px)} }
+      @media (prefers-reduced-motion: reduce) { .footer-fb,.footer-ft { animation:none } .footer-fb { opacity:.44 } }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="2500" fill="#0B0B0B" />
+  <g clip-path="url(#profile-outline)">
+    <rect x="40" y="400" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <g id="s02-index" class="profile-band">
+      <g transform="translate(0 770)">
+        <g>
+          <rect x="40" y="30" width="430" height="380" fill="url(#g2l)" />
+          <rect x="470" y="30" width="690" height="380" fill="url(#g2d)" />
+          <g clip-path="url(#g2dark)">
+            <rect x="470" y="30" width="690" height="380" fill="url(#g2grainP)" opacity=".16" />
+          </g>
+          <text class="s02-index-g" x="78" y="400" font-size="190" font-weight="700" fill="#0B0B0B" opacity=".07">02</text>
+          <text class="s02-index-m s02-index-t" x="78" y="82" fill="#0B0B0B">INDEX</text>
+          <rect x="78" y="90" width="26" height="3" fill="#FF2B2B" />
+          <text class="s02-index-g" x="78" y="150" font-size="38" font-weight="700" fill="#0B0B0B">Index / 002</text>
+          <text class="s02-index-m" x="78" y="186" font-size="10.5" fill="#55554F">GitHub profile</text>
+          <text class="s02-index-m" x="78" y="202" font-size="10.5" fill="#55554F">Bio and location</text>
+          <rect x="78" y="232" width="330" height="1" fill="#0B0B0B" opacity=".18" />
+          <text class="s02-index-m" x="78" y="256" font-size="9.5" letter-spacing="2.2" fill="#6E6E66">MAD KRELL</text>
+          <text class="s02-index-m" x="78" y="272" font-size="9.5" letter-spacing="2.2" fill="#6E6E66">AREA 51</text>
+          <rect x="78" y="300" width="56" height="22" rx="11" fill="#0B0B0B" />
+          <text class="s02-index-m s02-index-t" x="106" y="315" fill="#E9E9E3" text-anchor="middle">MK</text>
+          <text class="s02-index-m s02-index-t" x="1120" y="72" fill="#E9E9E3" text-anchor="end">2026</text>
+          <g class="s02-index-row">
+            <text class="s02-index-m s02-index-t" x="520" y="124" fill="#FF2B2B">01</text>
+            <text class="s02-index-g" x="572" y="126" font-size="19" font-weight="500" fill="#F2F2EC">Build high-quality FiveM resources</text>
+            <rect x="520" y="146" width="600" height="1" fill="#E9E9E3" opacity=".14" />
+          </g>
+          <g class="s02-index-row s02-index-r2">
+            <text class="s02-index-m s02-index-t" x="520" y="198" fill="#FF2B2B">02</text>
+            <text class="s02-index-g" x="572" y="200" font-size="19" font-weight="500" fill="#F2F2EC">Create modern and responsive UI</text>
+            <rect x="520" y="220" width="600" height="1" fill="#E9E9E3" opacity=".14" />
+          </g>
+          <g class="s02-index-row s02-index-r3">
+            <text class="s02-index-m s02-index-t" x="520" y="272" fill="#FF2B2B">03</text>
+            <text class="s02-index-g" x="572" y="274" font-size="19" font-weight="500" fill="#F2F2EC">Develop scalable backend systems</text>
+            <rect x="520" y="294" width="600" height="1" fill="#E9E9E3" opacity=".14" />
+          </g>
+          <g class="s02-index-row s02-index-r4">
+            <text class="s02-index-m s02-index-t" x="520" y="346" fill="#FF2B2B">04</text>
+            <text class="s02-index-g" x="572" y="348" font-size="19" font-weight="500" fill="#F2F2EC">Contribute to the FiveM community</text>
+          </g>
+          <path d="M1160,330 V410 H1080 Z" fill="url(#g2r)" />
+          <g fill="#E9E9E3" opacity=".6">
+            <rect x="1064" y="104" width="56" height="2" />
+            <rect x="1064" y="110" width="30" height="2" />
+            <rect x="1064" y="116" width="46" height="2" />
+            <rect x="1064" y="122" width="20" height="2" />
+          </g>
+        </g>
+      </g>
+      <rect x="40" y="800" width="1120" height="380" fill="#FF2B2B" class="band-glow" />
+    </g>
+    <rect x="40" y="800" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <g id="s03-stack" class="profile-band">
+      <g transform="translate(0 1150)">
+        <g>
+          <rect x="40" y="30" width="1120" height="380" fill="url(#g3d)" />
+          <rect x="40" y="30" width="1120" height="380" fill="url(#g3grainP)" opacity=".16" />
+          <rect class="s03-stack-sweep3" x="40" y="30" width="1120" height="380" fill="#FF2B2B" />
+          <text class="s03-stack-g" x="1118" y="396" font-size="190" font-weight="700" fill="#E9E9E3" opacity=".05" text-anchor="end">03</text>
+          <text class="s03-stack-m s03-stack-t" x="78" y="76" fill="#E9E9E3">STACK</text>
+          <rect x="78" y="84" width="26" height="3" fill="#FF2B2B" />
+          <text class="s03-stack-g" x="78" y="122" font-size="34" font-weight="700" fill="#F2F2EC">Stack / 003</text>
+          <text class="s03-stack-m" x="1120" y="76" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">WHAT IT IS BUILT WITH</text>
+          <rect x="236" y="146" width="1" height="238" fill="#E9E9E3" opacity=".14" />
+          <g>
+            <rect x="78" y="156" width="120" height="22" fill="url(#g3r)" />
+            <text class="s03-stack-m s03-stack-chip" x="138" y="171" fill="#0B0B0B" text-anchor="middle">CORE</text>
+            <text class="s03-stack-m" x="268" y="172" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Lua / TypeScript / JavaScript / C#</text>
+            <rect x="78" y="192" width="1042" height="1" fill="#E9E9E3" opacity=".10" />
+          </g>
+          <g>
+            <rect x="78" y="204" width="120" height="22" fill="url(#g3r)" />
+            <text class="s03-stack-m s03-stack-chip" x="138" y="219" fill="#0B0B0B" text-anchor="middle">INTERFACE</text>
+            <text class="s03-stack-m" x="268" y="220" font-size="14" letter-spacing=".4px" fill="#E9E9E3">React / Vite / Tailwind / Sass / Figma</text>
+            <rect x="78" y="240" width="1042" height="1" fill="#E9E9E3" opacity=".10" />
+          </g>
+          <g>
+            <rect x="78" y="252" width="120" height="22" fill="url(#g3r)" />
+            <text class="s03-stack-m s03-stack-chip" x="138" y="267" fill="#0B0B0B" text-anchor="middle">BACKEND</text>
+            <text class="s03-stack-m" x="268" y="268" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Node.js / Express / MySQL / MariaDB / Redis</text>
+            <rect x="78" y="288" width="1042" height="1" fill="#E9E9E3" opacity=".10" />
+          </g>
+          <g>
+            <rect x="78" y="300" width="120" height="22" fill="url(#g3r)" />
+            <text class="s03-stack-m s03-stack-chip" x="138" y="315" fill="#0B0B0B" text-anchor="middle">FIVEM</text>
+            <text class="s03-stack-m" x="268" y="316" font-size="14" letter-spacing=".4px" fill="#E9E9E3">ESX / QBCore / Qbox / ox_lib / NUI</text>
+            <rect x="78" y="336" width="1042" height="1" fill="#E9E9E3" opacity=".10" />
+          </g>
+          <g>
+            <rect x="78" y="348" width="120" height="22" fill="url(#g3r)" />
+            <text class="s03-stack-m s03-stack-chip" x="138" y="363" fill="#0B0B0B" text-anchor="middle">OPS</text>
+            <text class="s03-stack-m" x="268" y="364" font-size="14" letter-spacing=".4px" fill="#E9E9E3">Git / Docker / Linux / Cloudflare / Vercel</text>
+          </g>
+        </g>
+      </g>
+      <rect x="40" y="1180" width="1120" height="380" fill="#FF2B2B" class="band-glow" />
+    </g>
+    <rect x="40" y="1180" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <g id="s04-work" class="profile-band">
+      <g transform="translate(0 1530)">
+        <g>
+          <rect x="40" y="30" width="1120" height="380" fill="url(#g4l)" />
+          <g clip-path="url(#g4head)">
+            <rect x="40" y="30" width="1120" height="88" fill="url(#g4d)" />
+            <rect x="40" y="30" width="1120" height="88" fill="url(#g4grainP)" opacity=".18" />
+          </g>
+          <text class="s04-work-m s04-work-t" x="92" y="60" fill="#E9E9E3">WORK</text>
+          <rect x="92" y="68" width="26" height="3" fill="#FF2B2B" />
+          <text class="s04-work-g" x="92" y="104" font-size="30" font-weight="700" fill="#F2F2EC">Work / 004</text>
+          <text class="s04-work-m" x="1120" y="60" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">SELECTED — 3</text>
+          <g fill="#E9E9E3" opacity=".6">
+            <rect x="1060" y="78" width="60" height="2" />
+            <rect x="1060" y="84" width="34" height="2" />
+            <rect x="1060" y="90" width="48" height="2" />
+          </g>
+          <text class="s04-work-g" x="92" y="176" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">01</text>
+          <text class="s04-work-g" x="186" y="162" font-size="21" font-weight="700" fill="#0B0B0B">madkrell.xyz</text>
+          <text class="s04-work-m" x="186" y="184" font-size="10.5" fill="#55554F">Personal site and works archive.</text>
+          <text class="s04-work-m" x="648" y="170" font-size="10.5" letter-spacing="1.2px" fill="#55554F">React / Vite</text>
+          <rect class="s04-work-live" x="918" y="152" width="130" height="24" fill="url(#g4r)" />
+          <text class="s04-work-m s04-work-pill" x="983" y="168" fill="#0B0B0B" text-anchor="middle">LIVE</text>
+          <rect x="92" y="208" width="1028" height="1" fill="#0B0B0B" opacity=".16" />
+          <text class="s04-work-g" x="92" y="276" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">02</text>
+          <text class="s04-work-g" x="186" y="262" font-size="21" font-weight="700" fill="#0B0B0B">AL SCRIPTS</text>
+          <text class="s04-work-m" x="186" y="284" font-size="10.5" fill="#55554F">A collective of six FiveM developers creating original scripts…</text>
+          <text class="s04-work-m" x="648" y="270" font-size="10.5" letter-spacing="1.2px" fill="#55554F">FIVEM / SCRIPTS / ESX / QBCORE / TEBEX</text>
+          <rect x="918" y="252" width="130" height="24" fill="#0B0B0B" />
+          <text class="s04-work-m s04-work-pill" x="983" y="268" fill="#E9E9E3" text-anchor="middle">LIVE</text>
+          <rect x="92" y="308" width="1028" height="1" fill="#0B0B0B" opacity=".16" />
+          <text class="s04-work-g" x="92" y="376" font-size="46" font-weight="700" fill="#0B0B0B" opacity=".20">03</text>
+          <text class="s04-work-g" x="186" y="362" font-size="21" font-weight="700" fill="#0B0B0B" opacity=".55">TRAVOGEEK APP</text>
+          <text class="s04-work-m" x="186" y="384" font-size="10.5" fill="#55554F">The Travogeek experience going mobile — real-time booking, AI-…</text>
+          <text class="s04-work-m" x="648" y="370" font-size="10.5" letter-spacing="1.2px" fill="#55554F">React Native / Node.js / AI / Maps API</text>
+          <rect x="918" y="352" width="130" height="24" fill="none" stroke="#0B0B0B" stroke-opacity=".45" />
+          <text class="s04-work-m s04-work-pill" x="983" y="368" fill="#55554F" text-anchor="middle">RESEARCH</text>
+        </g>
+      </g>
+      <rect x="40" y="1560" width="1120" height="380" fill="#FF2B2B" class="band-glow" />
+    </g>
+    <rect x="40" y="1560" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <g id="s05-marks" class="profile-band">
+      <g transform="translate(0 1910)">
+        <g>
+          <rect x="40" y="30" width="1120" height="240" fill="url(#g5d)" />
+          <rect x="40" y="30" width="1120" height="240" fill="url(#g5grainP)" opacity=".16" />
+          <text class="s05-marks-m s05-marks-t" x="78" y="66" fill="#E9E9E3">MARKS</text>
+          <rect x="78" y="74" width="26" height="3" fill="#FF2B2B" />
+          <text class="s05-marks-g" x="78" y="104" font-size="28" font-weight="700" fill="#F2F2EC">Marks / 005</text>
+          <text class="s05-marks-m" x="1120" y="66" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">EARNED · VERIFIABLE ON PROFILE</text>
+          <rect x="40" y="118" width="1120" height="1" fill="#E9E9E3" opacity=".14" />
+          <g fill="#E9E9E3" opacity=".12">
+            <rect x="264" y="118" width="1" height="152" />
+            <rect x="488" y="118" width="1" height="152" />
+            <rect x="712" y="118" width="1" height="152" />
+            <rect x="936" y="118" width="1" height="152" />
+          </g>
+          <g class="s05-marks-mk">
+            <path d="M152,146 L166,170 L138,170 Z" fill="#FF2B2B" />
+            <text class="s05-marks-g" x="152" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">×4</text>
+            <text class="s05-marks-m s05-marks-nm" x="152" y="234" fill="#8C8C85" text-anchor="middle">PULL</text>
+            <text class="s05-marks-m s05-marks-nm" x="152" y="248" fill="#8C8C85" text-anchor="middle">SHARK</text>
+          </g>
+          <g class="s05-marks-mk s05-marks-d2">
+            <circle cx="376" cy="158" r="13" fill="none" stroke="#FF2B2B" stroke-width="3" />
+            <text class="s05-marks-g" x="376" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">×4</text>
+            <text class="s05-marks-m s05-marks-nm" x="376" y="234" fill="#8C8C85" text-anchor="middle">PAIR</text>
+            <text class="s05-marks-m s05-marks-nm" x="376" y="248" fill="#8C8C85" text-anchor="middle">EXTRAORDINAIRE</text>
+          </g>
+          <g class="s05-marks-mk s05-marks-d3">
+            <rect x="588" y="146" width="24" height="24" fill="#FF2B2B" />
+            <text class="s05-marks-g" x="600" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">×1</text>
+            <text class="s05-marks-m s05-marks-nm" x="600" y="234" fill="#8C8C85" text-anchor="middle">PUBLIC</text>
+            <text class="s05-marks-m s05-marks-nm" x="600" y="248" fill="#8C8C85" text-anchor="middle">SPONSOR</text>
+          </g>
+          <g class="s05-marks-mk s05-marks-d4">
+            <path d="M824,144 L838,158 L824,172 L810,158 Z" fill="none" stroke="#FF2B2B" stroke-width="3" />
+            <text class="s05-marks-g" x="824" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">×1</text>
+            <text class="s05-marks-m s05-marks-nm" x="824" y="234" fill="#8C8C85" text-anchor="middle">QUICKDRAW</text>
+            <text class="s05-marks-m s05-marks-nm" x="824" y="248" fill="#8C8C85" text-anchor="middle" />
+          </g>
+          <g class="s05-marks-mk s05-marks-d5">
+            <path d="M1048,145 L1060,152 L1060,165 L1048,172 L1036,165 L1036,152 Z" fill="#FF2B2B" />
+            <text class="s05-marks-g" x="1048" y="208" font-size="22" font-weight="700" fill="#F2F2EC" text-anchor="middle">×1</text>
+            <text class="s05-marks-m s05-marks-nm" x="1048" y="234" fill="#8C8C85" text-anchor="middle">YOLO</text>
+          </g>
+        </g>
+      </g>
+      <rect x="40" y="1940" width="1120" height="240" fill="#FF2B2B" class="band-glow" />
+    </g>
+    <rect x="40" y="1940" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <g id="s06-contact" class="profile-band">
+      <g transform="translate(0 2160)">
+        <g>
+          <rect x="40" y="20" width="1120" height="90" fill="url(#g6d)" />
+          <rect x="40" y="20" width="1120" height="90" fill="url(#g6grainP)" opacity=".15" />
+          <path d="M1040,20 H1136 L1160,44 V86 L1136,110 H1040 Z" fill="url(#g6r)" />
+          <text class="s06-contact-g" x="1096" y="80" font-size="46" font-weight="700" fill="#0B0B0B" text-anchor="middle">06</text>
+          <text class="s06-contact-m s06-contact-t" x="78" y="52" fill="#E9E9E3">CONTACT</text>
+          <rect x="78" y="60" width="26" height="3" fill="#FF2B2B" />
+          <text class="s06-contact-g" x="78" y="94" font-size="27" font-weight="700" fill="#F2F2EC">Contact / 006</text>
+          <text class="s06-contact-m" x="420" y="60" font-size="9.5" letter-spacing="2.2" fill="#8C8C85">OPEN TO FIVEM RESOURCE WORK,</text>
+          <text class="s06-contact-m" x="420" y="76" font-size="9.5" letter-spacing="2.2" fill="#8C8C85">INTERFACE BUILDS AND BACKEND SYSTEMS.</text>
+          <g fill="#E9E9E3" opacity=".65">
+            <rect x="912" y="46" width="42" height="2" />
+            <rect x="912" y="52" width="24" height="2" />
+            <rect x="912" y="58" width="36" height="2" />
+            <rect x="912" y="64" width="16" height="2" />
+            <rect x="912" y="70" width="42" height="2" />
+            <rect x="912" y="76" width="28" height="2" />
+          </g>
+        </g>
+      </g>
+      <rect x="40" y="2180" width="1120" height="90" fill="#FF2B2B" class="band-glow" />
+    </g>
+    <rect x="40" y="2180" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+    <rect x="40" y="2270" width="1120" height="104" fill="#131316" />
+    <a href="https://madkrell.xyz" class="contact-button">
+      <title>Website — madkrell.xyz</title>
+      <g transform="translate(118 2282)">
+        <g clip-path="url(#bwc)">
+          <rect width="300" height="80" fill="url(#bwr)" />
+          <rect width="7" height="80" fill="#0B0B0B" />
+          <text class="btn-web-g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#0B0B0B">WEBSITE</text>
+          <text class="btn-web-m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#0B0B0B" opacity=".75">MADKRELL.XYZ</text>
+          <path d="M258,28 l10,10 -10,10" fill="none" stroke="#0B0B0B" stroke-width="2.6" />
+        </g>
+      </g>
+      <path d="M118,2282 h300 v56 l-24,24 h-276 Z" fill="#FFFFFF" fill-opacity=".12" stroke="#FF5656" stroke-width="3" class="button-focus" />
+    </a>
+    <a href="https://discord.gg/rQKGwbcUMS" class="contact-button">
+      <title>Discord — AL Scripts</title>
+      <g transform="translate(450 2282)">
+        <g clip-path="url(#bdc)">
+          <rect width="300" height="80" fill="url(#bdd)" />
+          <rect width="7" height="80" fill="#FF2B2B" />
+          <text class="btn-discord-g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#F2F2EC">DISCORD</text>
+          <text class="btn-discord-m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#8C8C85">AL SCRIPTS</text>
+          <path d="M258,28 l10,10 -10,10" fill="none" stroke="#FF2B2B" stroke-width="2.6" />
+        </g>
+      </g>
+      <path d="M450,2282 h300 v56 l-24,24 h-276 Z" fill="#FFFFFF" fill-opacity=".12" stroke="#FF5656" stroke-width="3" class="button-focus" />
+    </a>
+    <a href="mailto:madkrellyt@gmail.com" class="contact-button">
+      <title>Email</title>
+      <g transform="translate(782 2282)">
+        <g clip-path="url(#bmc)">
+          <rect width="300" height="80" fill="url(#bmd)" />
+          <rect width="7" height="80" fill="#FF2B2B" />
+          <text class="btn-mail-g" x="30" y="38" font-size="17" font-weight="700" letter-spacing="1.5" fill="#F2F2EC">EMAIL</text>
+          <text class="btn-mail-m" x="30" y="60" font-size="9.5" letter-spacing="2" fill="#8C8C85">PROJECT ENQUIRIES</text>
+          <path d="M258,28 l10,10 -10,10" fill="none" stroke="#FF2B2B" stroke-width="2.6" />
+        </g>
+      </g>
+      <path d="M782,2282 h300 v56 l-24,24 h-276 Z" fill="#FFFFFF" fill-opacity=".12" stroke="#FF5656" stroke-width="3" class="button-focus" />
+    </a>
+    <g transform="translate(0 2352)">
+      <g>
+        <rect x="40" y="22" width="1200" height="106" fill="url(#fd)" />
+        <rect x="40" y="22" width="1200" height="106" fill="url(#fgrainP)" opacity=".16" />
+        <rect class="footer-ft" x="0" y="22" width="150" height="106" fill="#FF2B2B" opacity=".08" />
+        <path d="M40,66 L72,22 L168,22 L136,66 Z" fill="url(#fr)" />
+        <text class="footer-m" x="196" y="62" font-size="10" letter-spacing="2.4" font-weight="700" fill="#E9E9E3">MAD KRELL</text>
+        <text class="footer-m" x="196" y="78" font-size="10" letter-spacing="2.4" font-weight="700" fill="#E9E9E3">END OF FILE</text>
+        <rect x="196" y="88" width="26" height="3" fill="#FF2B2B" />
+        <text class="footer-g" x="640" y="84" font-size="34" font-weight="700" letter-spacing="3" fill="#F2F2EC" text-anchor="middle">MK</text>
+        <text class="footer-m" x="1084" y="62" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">CODE BUILDS WORLDS</text>
+        <text class="footer-m" x="1084" y="78" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">2026</text>
+        <g fill="#E9E9E3" opacity=".7">
+          <rect x="1106" y="52" width="40" height="2" />
+          <rect x="1106" y="58" width="22" height="2" />
+          <rect x="1106" y="64" width="34" height="2" />
+          <rect x="1106" y="70" width="16" height="2" />
+          <rect x="1106" y="76" width="40" height="2" />
+          <rect x="1106" y="82" width="28" height="2" />
+        </g>
+      </g>
+    </g>
+    <rect x="40" y="2374" width="1120" height="1" fill="#F2F2EC" opacity=".22" />
+  </g>
+  <path d="M68,20 H1132 L1160,48 V2452 L1132,2480 H68 L40,2452 V48 Z" fill="none" stroke="#FF2B2B" stroke-opacity=".48" stroke-width="1.5" class="frame" />
+</svg>
