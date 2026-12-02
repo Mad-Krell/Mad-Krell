@@ -113,7 +113,8 @@ def build(days: list[dict], st: dict) -> str:
 
     cells = "".join(
         f'<rect x="{GRID_X + d["col"] * STEP}" y="{GRID_Y + d["row"] * STEP}" '
-        f'width="{CELL}" height="{CELL}" fill="{LEVELS[d["level"]]}"/>'
+        f'width="{CELL}" height="{CELL}" fill="{LEVELS[d["level"]]}" class="heatmap-cell">'
+        f'<title>{d["date"]}: {d["count"]:,} contributions</title></rect>'
         for d in days
     )
 

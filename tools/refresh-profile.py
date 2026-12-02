@@ -14,12 +14,16 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+from build_panel import ARTWORK, build_panel
+
 activity = import_module("build-activity")
 USER = activity.USER
 ROOT = Path(__file__).resolve().parents[1]
 SITE_API = "https://api.madkrell.xyz/api"
 SEPARATOR = " / "
 BADGE_ORDER = ("pull-shark", "pair-extraordinaire", "public-sponsor", "quickdraw", "yolo")
+CONTACT_LABELS = {"btn-web.svg": "Website", "btn-discord.svg": "Discord", "btn-mail.svg": "Email"}
+START, END = "<!-- profile:begin -->", "<!-- profile:end -->"
 
 
 def request(url):
@@ -139,11 +143,46 @@ def render_marks(badges):
     return update_svg("s05-marks.svg", fields, f"Section 005 — Marks. GitHub achievements: {label}.")
 
 
+def render_readme(readme, sources, panel, links):
+    version = sha256(panel.encode("utf-8")).hexdigest()[:12]
+    interactive = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/profile.svg?v={version}"
+    contacts = " · ".join(
+        f'<a href="{escape(links[name], quote=True)}">{label}</a>'
+        for name, label in CONTACT_LABELS.items()
+    )
+    screen_reader_copy = "\n".join(
+        f'<p>{escape(ElementTree.fromstring(sources[name]).attrib["aria-label"])}</p>'
+        for name in ARTWORK if not name.startswith("btn-")
+    )
+    content = f"""<div align="center">
+
+<a href="{interactive}"><img src="assets/profile.svg?v={version}" alt="Mad Krell’s profile. Open the interactive panel." width="100%" /></a>
+
+<a href="{interactive}">Open interactive panel</a> · {contacts}
+
+</div>
+
+<details>
+<summary>Profile text</summary>
+
+{screen_reader_copy}
+
+</details>"""
+    begin = readme.index(START) + len(START)
+    end = readme.index(END, begin)
+    return readme[:begin] + f"\n\n{content}\n\n" + readme[end:]
+
+
 def main():
     config = json.loads((ROOT / "profile-data.json").read_text(encoding="utf-8"))
     year = str(date.today().year)
     svg = {}
-    links = {}
+    readme_path = ROOT / "README.md"
+    readme = readme_path.read_text(encoding="utf-8")
+    links = {
+        name: unescape(re.search(rf'<a href="([^"]+)">{label}</a>', readme)[1])
+        for name, label in CONTACT_LABELS.items()
+    }
     sources = {
         "activity": lambda: activity.parse(activity.fetch(USER)),
         "profile": lambda: json.loads(request(f"https://api.github.com/users/{USER}")),
@@ -206,26 +245,13 @@ def main():
         "Section 006 — Contact. " + " ".join(contact),
     )
 
-    readme_path = ROOT / "README.md"
-    readme = readme_path.read_text(encoding="utf-8")
-    for name, body in svg.items():
-        asset = ElementTree.fromstring(body)
-        alt = escape(asset.attrib["aria-label"], quote=True)
-        version = sha256(body.encode("utf-8")).hexdigest()[:12]
-        src = rf'assets/{re.escape(name)}(?:\?v=[0-9a-f]+)?'
-        readme, count = re.subn(
-            rf'(<img src="){src}(" alt=")[^"]*(")',
-            lambda match: f'{match[1]}assets/{name}?v={version}{match[2]}{alt}{match[3]}',
-            readme,
-        )
-        if count != 1:
-            raise ValueError(f"expected one README image for {name}")
-    for name, url in links.items():
-        readme = re.sub(
-            rf'(<a href=")[^"]+("><img src="assets/{re.escape(name)}\b)',
-            lambda match: f"{match[1]}{escape(url, quote=True)}{match[2]}",
-            readme,
-        )
+    sources = {
+        name: svg[name] if name in svg else (ROOT / "assets" / name).read_text(encoding="utf-8")
+        for name in ARTWORK
+    }
+    panel = build_panel(sources, links)
+    readme = render_readme(readme, sources, panel, links)
+    svg["profile.svg"] = panel
     for name, body in svg.items():
         (ROOT / "assets" / name).write_text(body, encoding="utf-8", newline="\n")
     readme_path.write_text(readme, encoding="utf-8", newline="\n")
