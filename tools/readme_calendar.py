@@ -5,12 +5,11 @@ from hashlib import sha256
 from html import escape
 from xml.etree import ElementTree as ET
 
-from build_panel import BANDS, TOP, WIDTH, add, rect, tag
+from build_panel import BANDS, LEFT, RIGHT, TOP, WIDTH, add, rect, tag
 
 
 CALENDAR_ANCHOR = "#red-heatmap"
-CELL_SIZE = 10
-LABEL_WIDTH = 30
+ROW_HEIGHT = 20
 
 
 def asset_url(name, body):
@@ -37,9 +36,23 @@ def slice_panel(body, first, last):
     return ET.tostring(svg, encoding="unicode") + "\n"
 
 
-def svg_image(width, height):
-    return ET.Element(tag("svg"), width=str(width), height=str(height),
-                      viewBox=f"0 0 {width} {height}")
+def strip(first, end, color):
+    # The small intrinsic width lets GitHub's max-height cap each row at the
+    # same height while the HTML width scales all pieces with the artwork.
+    svg = ET.Element(tag("svg"), width="1", height=str(ROW_HEIGHT),
+                      viewBox=f"{first} 0 {end - first} {ROW_HEIGHT}", preserveAspectRatio="none")
+    rect(svg, 0, 0, WIDTH, ROW_HEIGHT, fill="#0B0B0B")
+    rect(svg, LEFT, 0, RIGHT - LEFT, ROW_HEIGHT, fill=color)
+    for x in (LEFT, RIGHT):
+        add(svg, "path", d=f"M{x},0 V{ROW_HEIGHT}", stroke="#FF2B2B",
+            **{"stroke-width": "1.5", "stroke-opacity": ".48"})
+    return svg
+
+
+def label(svg, text, x, align="start"):
+    add(svg, "text", x=x, y=13, fill="#A6A6A2", **{
+        "text-anchor": align, "font-size": "11", "font-family": "monospace",
+    }).text = text
 
 
 def svg_source(svg):
@@ -66,51 +79,72 @@ def render_calendar(panel, activity_svg, activity):
         raise ValueError("The activity SVG has no contribution calendar cells.")
 
     max_col = max(column for column, _ in cells)
-    calendar_width = LABEL_WIDTH + (max_col + 1) * CELL_SIZE
-    month_row = svg_image(calendar_width, 15)
+    grid_end = activity.GRID_X + (max_col + 1) * activity.STEP
+    background = activity.CALENDAR_BACKGROUND
+    month_row = strip(0, WIDTH, background)
     seen_months = set()
     for (column, _), (day, _, _) in sorted(cells.items()):
         key = (day.year, day.month)
         if day.day <= 7 and key not in seen_months:
             seen_months.add(key)
-            x = LABEL_WIDTH + column * CELL_SIZE
-            add(month_row, "text", x=min(x, calendar_width - 18), y=11, fill="#8C8C85",
-                **{"font-size": 9, "font-family": "monospace"}).text = day.strftime("%b")
+            x = activity.GRID_X + column * activity.STEP
+            label(month_row, day.strftime("%b").upper(), min(x, RIGHT - 24))
+
+    legend = strip(0, WIDTH, background)
+    legend_start = grid_end - 125
+    label(legend, "LESS", legend_start - 8, "end")
+    label(legend, "MORE", legend_start + len(activity.LEVELS) * 18 + 8)
+    for index, color in enumerate(activity.LEVELS):
+        rect(legend, legend_start + index * 18, 4, 14, 12, fill=color)
 
     activity_start = TOP + BANDS[0][3]
     activity_end = activity_start + BANDS[1][3]
-    stats_end = activity_start + activity.GRID_Y - BANDS[1][2] - 22
+    stats_end = activity_start + activity.GRID_Y - BANDS[1][2] - 21
     full_height = int(ET.fromstring(panel).attrib["height"])
     assets = {
-        "profile-top.svg": slice_panel(panel, 0, stats_end),
-        "profile-bottom.svg": slice_panel(panel, activity_end, full_height),
-        "heatmap-months.svg": svg_source(month_row),
-        "heatmap-empty.svg": svg_source(svg_image(CELL_SIZE, CELL_SIZE)),
+        "profile-lead.svg": slice_panel(panel, 0, stats_end),
+        "profile-tail.svg": slice_panel(panel, activity_end, full_height),
+        "calendar-months.svg": svg_source(month_row),
+        "calendar-legend.svg": svg_source(legend),
+        "calendar-right.svg": svg_source(strip(grid_end, WIDTH, background)),
     }
-    for level, color in enumerate(activity.LEVELS):
-        tile = svg_image(CELL_SIZE, CELL_SIZE)
-        rect(tile, 1, 1, CELL_SIZE - 2, CELL_SIZE - 2, fill=color)
-        assets[f"heatmap-{level}.svg"] = svg_source(tile)
+    weekdays = ("plain", "mon", "plain", "wed", "plain", "fri", "plain")
+    for day in dict.fromkeys(weekdays):
+        side = strip(0, activity.GRID_X, background)
+        if day != "plain":
+            label(side, day.upper(), activity.GRID_X - 10, "end")
+        assets[f"calendar-left-{day}.svg"] = svg_source(side)
+    for level, color in zip((*range(len(activity.LEVELS)), "empty"), (*activity.LEVELS, None)):
+        step = activity.STEP
+        tile = ET.Element(tag("svg"), width="1", height=str(ROW_HEIGHT),
+                          viewBox=f"0 0 {step} {step}")
+        rect(tile, -300, -300, step + 600, step + 600, fill=background)
+        if color:
+            inset = activity.GAP / 2
+            rect(tile, inset, inset, activity.CELL, activity.CELL, fill=color)
+        assets[f"calendar-tile-{level}.svg"] = svg_source(tile)
 
     def image(name, alt="", title=None, **attrs):
         attributes = " ".join(f'{key}="{value}"' for key, value in attrs.items())
         tooltip = f' title="{escape(title, quote=True)}"' if title else ""
-        return f'<img src="{asset_url(name, assets[name])}" alt="{escape(alt, quote=True)}"{tooltip} {attributes} />'
+        return f'<img src="{asset_url(name, assets[name])}" alt="{escape(alt, quote=True)}"{tooltip} align="top" {attributes} />'
 
-    def square(name, description=None):
-        img = image(name, description or "", description, width=CELL_SIZE, height=CELL_SIZE)
+    def piece(name, width, description=None):
+        size = f"{width / WIDTH:.8%}"
+        img = image(name, description or "", description, width=size, height=ROW_HEIGHT)
         return f'<a href="{CALENDAR_ANCHOR}" tabindex="-1">{img}</a>'
 
-    palette = "".join(square(f"heatmap-{level}.svg") for level in range(len(activity.LEVELS)))
-    months = image("heatmap-months.svg", "Contribution calendar months", width=calendar_width, height=15)
+    months = image("calendar-months.svg", "Contribution calendar months", width="100%", height=ROW_HEIGHT)
     lines = [f'<a id="red-heatmap" href="{CALENDAR_ANCHOR}" tabindex="-1">{months}</a>']
-    for row, label in enumerate(("", "Mon", "", "Wed", "", "Fri", "")):
-        tiles = []
+    for row, day in enumerate(weekdays):
+        tiles = [piece(f"calendar-left-{day}.svg", activity.GRID_X)]
         for column in range(max_col + 1):
             cell = cells.get((column, row))
-            tiles.append(square(f"heatmap-{cell[1]}.svg", cell[2]) if cell else square("heatmap-empty.svg"))
-        lines.append(f"{label:<4}" + "".join(tiles))
-    lines.append(f"Less {palette} More")
-    top = image("profile-top.svg", "Mad Krell profile and contribution totals", width="100%")
-    bottom = image("profile-bottom.svg", "Bio, stack, work, achievements, contact, and footer", width="100%")
+            level, description = (cell[1], cell[2]) if cell else ("empty", None)
+            tiles.append(piece(f"calendar-tile-{level}.svg", activity.STEP, description))
+        tiles.append(piece("calendar-right.svg", WIDTH - grid_end))
+        lines.append("".join(tiles))
+    lines.append(piece("calendar-legend.svg", WIDTH))
+    top = image("profile-lead.svg", "Mad Krell profile and contribution totals", width="100%")
+    bottom = image("profile-tail.svg", "Bio, stack, work, achievements, contact, and footer", width="100%")
     return top, "\n".join(lines), bottom, assets

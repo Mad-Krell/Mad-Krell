@@ -396,6 +396,7 @@
           <rect x="352" y="146" width="1" height="58" fill="#E9E9E3" opacity=".14" />
           <rect x="592" y="146" width="1" height="58" fill="#E9E9E3" opacity=".14" />
           <rect x="832" y="146" width="1" height="58" fill="#E9E9E3" opacity=".14" />
+          <rect x="40" y="214" width="1120" height="216" fill="#141418" />
           <rect x="40" y="214" width="1120" height="1" fill="#E9E9E3" opacity=".14" />
           <text class="s01-activity-m s01-activity-lab" x="112" y="224">DEC</text>
           <text class="s01-activity-m s01-activity-lab" x="184" y="224">JAN</text>

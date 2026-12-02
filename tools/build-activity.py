@@ -27,6 +27,7 @@ RED = "#FF2B2B"
 INK = "#0B0B0B"
 PAPER = "#E9E9E3"
 GREY = "#8C8C85"
+CALENDAR_BACKGROUND = "#141418"
 
 CELL, GAP = 15, 3
 STEP = CELL + GAP
@@ -217,6 +218,7 @@ def build(days: list[dict], st: dict) -> str:
     {blocks}
     {rules}
 
+    <rect x="40" y="214" width="1120" height="216" fill="{CALENDAR_BACKGROUND}"/>
     <rect x="40" y="214" width="1120" height="1" fill="{PAPER}" opacity=".14"/>
 
     {months_svg}
