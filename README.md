@@ -20,9 +20,9 @@
 
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/Mad-Krell/Mad-Krell/main/assets/profile.svg?v=d5b07d484ef3"><img src="assets/profile.svg?v=d5b07d484ef3" alt="Mad Krell’s profile. Open the interactive panel." width="100%" /></a>
+<a href="https://raw.githubusercontent.com/Mad-Krell/Mad-Krell/main/assets/profile.svg?v=d193c0170fcd"><img src="assets/profile.svg?v=d193c0170fcd" alt="Mad Krell’s profile. Open the interactive panel." width="100%" /></a>
 
-<a href="https://raw.githubusercontent.com/Mad-Krell/Mad-Krell/main/assets/profile.svg?v=d5b07d484ef3">Open interactive panel</a> · <a href="https://madkrell.xyz">Website</a> · <a href="https://discord.gg/rQKGwbcUMS">Discord</a> · <a href="mailto:madkrellyt@gmail.com">Email</a>
+<a href="https://raw.githubusercontent.com/Mad-Krell/Mad-Krell/main/assets/profile.svg?v=d193c0170fcd">Open interactive panel</a> · <a href="https://madkrell.xyz">Website</a> · <a href="https://discord.gg/rQKGwbcUMS">Discord</a> · <a href="mailto:madkrellyt@gmail.com">Email</a>
 
 </div>
 
@@ -30,7 +30,7 @@
 <summary>Profile text</summary>
 
 <p>Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community</p>
-<p>Section 001 - Signal. 6241 contributions in the last 12 months, current streak 15 days, longest streak 54 days, 127 active days.</p>
+<p>Section 001 - Signal. 6242 contributions in the last 12 months, current streak 15 days, longest streak 54 days, 127 active days.</p>
 <p>Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community</p>
 <p>Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel.</p>
 <p>Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE.</p>
