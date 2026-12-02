@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 from build_panel import ARTWORK, build_panel
+from readme_calendar import render_calendar
 
 activity = import_module("build-activity")
 USER = activity.USER
@@ -143,11 +144,10 @@ def render_marks(badges):
     return update_svg("s05-marks.svg", fields, f"Section 005 — Marks. GitHub achievements: {label}.")
 
 
-def render_readme(readme, sources, panel, links):
+def render_readme(readme, sources, panel, links, artwork):
     version = sha256(panel.encode("utf-8")).hexdigest()[:12]
     interactive = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/profile.svg?v={version}"
-    activity_label = ElementTree.fromstring(sources["s01-activity.svg"]).attrib["aria-label"]
-    tooltip = escape(activity_label.partition(". ")[2] or activity_label, quote=True)
+    top, calendar, bottom = artwork
     contacts = " · ".join(
         f'<a href="{escape(links[name], quote=True)}">{label}</a>'
         for name, label in CONTACT_LABELS.items()
@@ -158,7 +158,9 @@ def render_readme(readme, sources, panel, links):
     )
     content = f"""<div align="center">
 
-<a href="{interactive}"><img src="assets/profile.svg?v={version}" alt="Mad Krell’s profile. Open the interactive panel." title="{tooltip}" width="100%" /></a>
+<pre align="center">{top}
+{calendar}
+{bottom}</pre>
 
 <a href="{interactive}">Open interactive panel</a> · {contacts}
 
@@ -252,8 +254,10 @@ def main():
         for name in ARTWORK
     }
     panel = build_panel(sources, links)
-    readme = render_readme(readme, sources, panel, links)
+    top, calendar, bottom, calendar_assets = render_calendar(panel, sources["s01-activity.svg"], activity)
+    readme = render_readme(readme, sources, panel, links, (top, calendar, bottom))
     svg["profile.svg"] = panel
+    svg.update(calendar_assets)
     for name, body in svg.items():
         (ROOT / "assets" / name).write_text(body, encoding="utf-8", newline="\n")
     readme_path.write_text(readme, encoding="utf-8", newline="\n")

@@ -9,6 +9,7 @@ on:
       - tools/build-activity.py
       - tools/refresh-profile.py
       - tools/build_panel.py
+      - tools/readme_calendar.py
       - profile-data.json
       - .github/workflows/activity.yml
 
