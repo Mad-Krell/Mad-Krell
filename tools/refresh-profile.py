@@ -148,9 +148,11 @@ def render_readme(readme, sources, artwork):
         f'<p>{escape(ElementTree.fromstring(sources[name]).attrib["aria-label"])}</p>'
         for name in ARTWORK if not name.startswith("btn-")
     )
-    # Keep these tags in one raw HTML block so the superscript/subscript
-    # sizing reduces the pre's minimum line height on GitHub.
-    content = f"""<div align="center"><sub><sup><sub><sup><pre align="center">{artwork}</pre></sup></sub></sup></sub></div>
+    # GitHub's inline type styles shrink the pre's minimum line height
+    # below the tile size on narrow screens. Keep this one raw HTML block.
+    opening = '<div align="center"><sub><sup><sub><sup><samp><samp><code><tt><pre align="center">'
+    closing = '</pre></tt></code></samp></samp></sup></sub></sup></sub></div>'
+    content = f"""{opening}{artwork}{closing}
 
 <details>
 <summary>Profile text</summary>

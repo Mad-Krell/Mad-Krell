@@ -383,7 +383,7 @@
           <text class="s01-activity-g" x="236" y="104" font-size="30" font-weight="700" fill="#F2F2EC">Signal / 001</text>
           <circle class="s01-activity-live" cx="1000" cy="54" r="4" fill="#FF2B2B" />
           <text class="s01-activity-m s01-activity-lab" x="1014" y="58">5 MIN CHECKS</text>
-          <text class="s01-activity-m s01-activity-lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-03</text>
+          <text class="s01-activity-m s01-activity-lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-02</text>
           <rect x="40" y="126" width="1120" height="1" fill="#E9E9E3" opacity=".14" />
           <text class="s01-activity-g s01-activity-num" x="112" y="176" fill="#F2F2EC">6,249</text>
           <text class="s01-activity-m s01-activity-lab" x="112" y="198" fill="#8C8C85">CONTRIBUTIONS / 12 MO</text>
