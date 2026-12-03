@@ -127,8 +127,8 @@ def render_github_panel(panel, sources, links, activity):
         "profile-lead.svg": slice_panel(panel, 0, stats_end),
         "profile-content.svg": slice_panel(panel, activity_end, BUTTONS_TOP),
         "profile-footer.svg": slice_panel(panel, BUTTONS_TOP + BUTTONS_HEIGHT, full_height),
-        "signal-months.svg": svg_source(month_row),
-        "signal-legend.svg": svg_source(legend),
+        "signal-calendar-heading.svg": svg_source(month_row),
+        "signal-calendar-key.svg": svg_source(legend),
         "signal-right.svg": svg_source(calendar_strip(grid_end, WIDTH)),
     }
     weekdays = ("plain", "mon", "plain", "wed", "plain", "fri", "plain")
@@ -156,7 +156,7 @@ def render_github_panel(panel, sources, links, activity):
         img = image(name, description or "", description, width=size)
         return f'<a href="{CALENDAR_ANCHOR}" tabindex="-1">{img}</a>'
 
-    months = image("signal-months.svg", "Contribution calendar months", width="100%")
+    months = image("signal-calendar-heading.svg", "Contribution calendar months", width="100%")
     lines = [f'<a id="red-heatmap" href="{CALENDAR_ANCHOR}" tabindex="-1">{months}</a>']
     for row, day in enumerate(weekdays):
         tiles = [piece(f"signal-left-{day}.svg", activity.GRID_X)]
@@ -166,7 +166,7 @@ def render_github_panel(panel, sources, links, activity):
             tiles.append(piece(f"signal-tile-{level}.svg", activity.STEP, description))
         tiles.append(piece("signal-right.svg", WIDTH - grid_end))
         lines.append("".join(tiles))
-    lines.append(piece("signal-legend.svg", WIDTH))
+    lines.append(piece("signal-calendar-key.svg", WIDTH))
     top = image("profile-lead.svg", "Mad Krell profile and contribution totals", width="100%")
     body = image("profile-content.svg", "Bio, stack, work, achievements, and contact", width="100%")
     footer = image("profile-footer.svg", "Mad Krell footer", width="100%")
