@@ -2,7 +2,6 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
-from hashlib import sha256
 from html import escape, unescape
 from importlib import import_module
 import json
@@ -144,20 +143,14 @@ def render_marks(badges):
     return update_svg("s05-marks.svg", fields, f"Section 005 — Marks. GitHub achievements: {label}.")
 
 
-def render_readme(readme, sources, panel, artwork):
-    version = sha256(panel.encode("utf-8")).hexdigest()[:12]
-    interactive = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/profile.svg?v={version}"
+def render_readme(readme, sources, artwork):
     screen_reader_copy = "\n".join(
         f'<p>{escape(ElementTree.fromstring(sources[name]).attrib["aria-label"])}</p>'
         for name in ARTWORK if not name.startswith("btn-")
     )
-    content = f"""<div align="center">
-
-<pre align="center">{artwork}</pre>
-
-<a href="{interactive}">Open interactive panel</a>
-
-</div>
+    # Keep these tags in one raw HTML block so the superscript/subscript
+    # sizing reduces the pre's minimum line height on GitHub.
+    content = f"""<div align="center"><sub><sup><sub><sup><pre align="center">{artwork}</pre></sup></sub></sup></sub></div>
 
 <details>
 <summary>Profile text</summary>
@@ -250,7 +243,7 @@ def main():
     }
     panel = build_panel(sources, links)
     artwork, calendar_assets = render_github_panel(panel, sources, links, activity)
-    readme = render_readme(readme, sources, panel, artwork)
+    readme = render_readme(readme, sources, artwork)
     svg["profile.svg"] = panel
     svg.update(calendar_assets)
     for name, body in svg.items():

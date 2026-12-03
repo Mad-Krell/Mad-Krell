@@ -12,8 +12,6 @@ from build_panel import (
 
 
 CALENDAR_ANCHOR = "#red-heatmap"
-# GitHub's preformatted lines have a 17.25px minimum at the default size.
-ROW_HEIGHT = 18
 
 
 def asset_url(name, body):
@@ -51,15 +49,12 @@ def grain(svg, x, y, width, height):
     rect(svg, x, y, width, height, fill="url(#calendar-grain)", opacity=".10")
 
 
-def strip(first, end, color, *, height=ROW_HEIGHT, responsive=False):
-    # The small intrinsic width lets GitHub's max-height cap each row at the
-    # same height while the HTML width scales all pieces with the artwork.
-    natural_width = end - first if responsive else 1
-    svg = ET.Element(tag("svg"), width=str(natural_width), height=str(height),
+def strip(first, end, color, *, height, textured=True):
+    svg = ET.Element(tag("svg"), width=str(end - first), height=str(height),
                       viewBox=f"{first} 0 {end - first} {height}", preserveAspectRatio="none")
     rect(svg, 0, 0, WIDTH, height, fill="#0B0B0B")
     rect(svg, LEFT, 0, RIGHT - LEFT, height, fill=color)
-    if not responsive:
+    if textured:
         grain(svg, LEFT, 0, RIGHT - LEFT, height)
     for x in (LEFT, RIGHT):
         add(svg, "path", d=f"M{x},0 V{height}", stroke="#FF2B2B",
@@ -68,7 +63,7 @@ def strip(first, end, color, *, height=ROW_HEIGHT, responsive=False):
 
 
 def label(svg, text, x, align="start"):
-    add(svg, "text", x=x, y=ROW_HEIGHT // 2 + 3, fill="#A6A6A2", **{
+    add(svg, "text", x=x, y=int(svg.attrib["height"]) // 2 + 3, fill="#A6A6A2", **{
         "text-anchor": align, "font-size": "10.5", "font-family": "monospace",
     }).text = text
 
@@ -96,24 +91,30 @@ def render_github_panel(panel, sources, links, activity):
     if not cells:
         raise ValueError("The activity SVG has no contribution calendar cells.")
 
-    max_col = max(column for column, _ in cells)
-    grid_end = activity.GRID_X + (max_col + 1) * activity.STEP
+    step = activity.STEP
     background = activity.CALENDAR_BACKGROUND
-    month_row = strip(0, WIDTH, background)
+
+    def calendar_strip(first, end):
+        return strip(first, end, background, height=step)
+
+    max_col = max(column for column, _ in cells)
+    grid_end = activity.GRID_X + (max_col + 1) * step
+    month_row = calendar_strip(0, WIDTH)
     seen_months = set()
     for (column, _), (day, _, _) in sorted(cells.items()):
         key = (day.year, day.month)
         if day.day <= 7 and key not in seen_months:
             seen_months.add(key)
-            x = activity.GRID_X + column * activity.STEP
+            x = activity.GRID_X + column * step
             label(month_row, day.strftime("%b").upper(), min(x, RIGHT - 24))
 
-    legend = strip(0, WIDTH, background)
+    legend = calendar_strip(0, WIDTH)
     legend_start = grid_end - 125
     label(legend, "LESS", legend_start - 8, "end")
-    label(legend, "MORE", legend_start + len(activity.LEVELS) * 18 + 8)
+    label(legend, "MORE", legend_start + len(activity.LEVELS) * step + 8)
+    inset = activity.GAP / 2
     for index, color in enumerate(activity.LEVELS):
-        rect(legend, legend_start + index * 18, (ROW_HEIGHT - 10) // 2, 14, 10, fill=color)
+        rect(legend, legend_start + index * step + inset, inset, activity.CELL, activity.CELL, fill=color)
 
     activity_start = TOP + BANDS[0][3]
     activity_end = activity_start + BANDS[1][3]
@@ -125,22 +126,20 @@ def render_github_panel(panel, sources, links, activity):
         "profile-footer.svg": slice_panel(panel, BUTTONS_TOP + BUTTONS_HEIGHT, full_height),
         "signal-months.svg": svg_source(month_row),
         "signal-legend.svg": svg_source(legend),
-        "signal-right.svg": svg_source(strip(grid_end, WIDTH, background)),
+        "signal-right.svg": svg_source(calendar_strip(grid_end, WIDTH)),
     }
     weekdays = ("plain", "mon", "plain", "wed", "plain", "fri", "plain")
     for day in dict.fromkeys(weekdays):
-        side = strip(0, activity.GRID_X, background)
+        side = calendar_strip(0, activity.GRID_X)
         if day != "plain":
             label(side, day.upper(), activity.GRID_X - 10, "end")
         assets[f"signal-left-{day}.svg"] = svg_source(side)
     for level, color in zip((*range(len(activity.LEVELS)), "empty"), (*activity.LEVELS, None)):
-        step = activity.STEP
-        tile = ET.Element(tag("svg"), width="1", height=str(ROW_HEIGHT),
+        tile = ET.Element(tag("svg"), width=str(step), height=str(step),
                           viewBox=f"0 0 {step} {step}")
-        rect(tile, -60, -60, step + 120, step + 120, fill=background)
-        grain(tile, -60, -60, step + 120, step + 120)
+        rect(tile, 0, 0, step, step, fill=background)
+        grain(tile, 0, 0, step, step)
         if color:
-            inset = activity.GAP / 2
             rect(tile, inset, inset, activity.CELL, activity.CELL, fill=color)
         assets[f"signal-tile-{level}.svg"] = svg_source(tile)
 
@@ -151,10 +150,10 @@ def render_github_panel(panel, sources, links, activity):
 
     def piece(name, width, description=None):
         size = f"{width / WIDTH:.8%}"
-        img = image(name, description or "", description, width=size, height=ROW_HEIGHT)
+        img = image(name, description or "", description, width=size)
         return f'<a href="{CALENDAR_ANCHOR}" tabindex="-1">{img}</a>'
 
-    months = image("signal-months.svg", "Contribution calendar months", width="100%", height=ROW_HEIGHT)
+    months = image("signal-months.svg", "Contribution calendar months", width="100%")
     lines = [f'<a id="red-heatmap" href="{CALENDAR_ANCHOR}" tabindex="-1">{months}</a>']
     for row, day in enumerate(weekdays):
         tiles = [piece(f"signal-left-{day}.svg", activity.GRID_X)]
@@ -174,7 +173,7 @@ def render_github_panel(panel, sources, links, activity):
 
 def render_contacts(sources, links, assets, image):
     def contact_strip(first, end):
-        return strip(first, end, BUTTONS_BACKGROUND, height=BUTTONS_HEIGHT, responsive=True)
+        return strip(first, end, BUTTONS_BACKGROUND, height=BUTTONS_HEIGHT, textured=False)
 
     def spacer(name, first, end):
         assets[name] = svg_source(contact_strip(first, end))
