@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Section 001 - Signal. 6,250 contributions in the last 12 months. Current streak: 15 days. Longest streak: 54 days. 127 active days.">
   <title>SIGNAL &#47; 001</title>
-  <desc>Contribution calendar for Mad-Krell through 2026-12-03.</desc>
+  <desc>Contribution calendar for Mad-Krell through 2026-12-02.</desc>
 
   <defs>
     <linearGradient id="a1d" x1="0" y1="0" x2="0.6" y2="1">
@@ -46,7 +46,7 @@
 
     <circle class="live" cx="1000" cy="54" r="4" fill="#FF2B2B"/>
     <text class="m lab" x="1014" y="58">5 MIN CHECKS</text>
-    <text class="m lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-03</text>
+    <text class="m lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-02</text>
 
     <rect x="40" y="126" width="1120" height="1" fill="#E9E9E3" opacity=".14"/>
 

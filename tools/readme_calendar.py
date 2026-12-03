@@ -12,6 +12,7 @@ from build_panel import (
 
 
 CALENDAR_ANCHOR = "#red-heatmap"
+CALENDAR_PADDING = 24
 
 
 def asset_url(name, body):
@@ -62,8 +63,8 @@ def strip(first, end, color, *, height, textured=True):
     return svg
 
 
-def label(svg, text, x, align="start"):
-    add(svg, "text", x=x, y=int(svg.attrib["height"]) // 2 + 3, fill="#A6A6A2", **{
+def label(svg, text, x, y, align="start"):
+    add(svg, "text", x=x, y=y, fill="#A6A6A2", **{
         "text-anchor": align, "font-size": "10.5", "font-family": "monospace",
     }).text = text
 
@@ -93,25 +94,27 @@ def render_github_panel(panel, sources, links, activity):
 
     step = activity.STEP
     background = activity.CALENDAR_BACKGROUND
+    label_y = step // 2 + 3
 
-    def calendar_strip(first, end):
-        return strip(first, end, background, height=step)
+    def calendar_strip(first, end, *, height=step):
+        return strip(first, end, background, height=height)
 
     max_col = max(column for column, _ in cells)
     grid_end = activity.GRID_X + (max_col + 1) * step
-    month_row = calendar_strip(0, WIDTH)
+    month_row = calendar_strip(0, WIDTH, height=step + CALENDAR_PADDING)
     seen_months = set()
     for (column, _), (day, _, _) in sorted(cells.items()):
         key = (day.year, day.month)
         if day.day <= 7 and key not in seen_months:
             seen_months.add(key)
             x = activity.GRID_X + column * step
-            label(month_row, day.strftime("%b").upper(), min(x, RIGHT - 24))
+            label(month_row, day.strftime("%b").upper(), min(x, RIGHT - 24),
+                  CALENDAR_PADDING + label_y)
 
-    legend = calendar_strip(0, WIDTH)
+    legend = calendar_strip(0, WIDTH, height=step + CALENDAR_PADDING)
     legend_start = grid_end - 125
-    label(legend, "LESS", legend_start - 8, "end")
-    label(legend, "MORE", legend_start + len(activity.LEVELS) * step + 8)
+    label(legend, "LESS", legend_start - 8, label_y, "end")
+    label(legend, "MORE", legend_start + len(activity.LEVELS) * step + 8, label_y)
     inset = activity.GAP / 2
     for index, color in enumerate(activity.LEVELS):
         rect(legend, legend_start + index * step + inset, inset, activity.CELL, activity.CELL, fill=color)
@@ -132,7 +135,7 @@ def render_github_panel(panel, sources, links, activity):
     for day in dict.fromkeys(weekdays):
         side = calendar_strip(0, activity.GRID_X)
         if day != "plain":
-            label(side, day.upper(), activity.GRID_X - 10, "end")
+            label(side, day.upper(), activity.GRID_X - 10, label_y, "end")
         assets[f"signal-left-{day}.svg"] = svg_source(side)
     for level, color in zip((*range(len(activity.LEVELS)), "empty"), (*activity.LEVELS, None)):
         tile = ET.Element(tag("svg"), width=str(step), height=str(step),
