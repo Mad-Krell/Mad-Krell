@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="profile-title profile-desc" width="1200" height="2500" viewBox="0 0 1200 2500" role="group">
   <title id="profile-title">Mad Krell — Profile</title>
-  <desc id="profile-desc">Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 001 - Signal. 8,987 contributions in the last 12 months. Current streak: 33 days. Longest streak: 54 days. 145 active days. Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel. Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE. Section 005 — Marks. GitHub achievements: Pull Shark ×4, Pair Extraordinaire ×4, Public Sponsor, Quickdraw, YOLO. Section 006 — Contact. Open to FiveM resource work, interface builds and backend systems. Mad Krell — end of file, 2026.</desc>
+  <desc id="profile-desc">Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 001 - Signal. 9,479 contributions in the last 12 months. Current streak: 34 days. Longest streak: 54 days. 146 active days. Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel. Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE. Section 005 — Marks. GitHub achievements: Pull Shark ×4, Pair Extraordinaire ×4, Public Sponsor, Quickdraw, YOLO. Section 006 — Contact. Open to FiveM resource work, interface builds and backend systems. Mad Krell — end of file, 2026.</desc>
   <defs>
     <clipPath id="profile-outline">
       <path d="M68,20 H1132 L1160,48 V2452 L1132,2480 H68 L40,2452 V48 Z" />
@@ -383,15 +383,15 @@
           <text class="s01-activity-g" x="236" y="104" font-size="30" font-weight="700" fill="#F2F2EC">Signal / 001</text>
           <circle class="s01-activity-live" cx="1000" cy="54" r="4" fill="#FF2B2B" />
           <text class="s01-activity-m s01-activity-lab" x="1014" y="58">5 MIN CHECKS</text>
-          <text class="s01-activity-m s01-activity-lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-21</text>
+          <text class="s01-activity-m s01-activity-lab" x="1120" y="86" text-anchor="end">THROUGH 2026-12-22</text>
           <rect x="40" y="126" width="1120" height="1" fill="#E9E9E3" opacity=".14" />
-          <text class="s01-activity-g s01-activity-num" x="112" y="176" fill="#F2F2EC">8,987</text>
+          <text class="s01-activity-g s01-activity-num" x="112" y="176" fill="#F2F2EC">9,479</text>
           <text class="s01-activity-m s01-activity-lab" x="112" y="198" fill="#8C8C85">CONTRIBUTIONS / 12 MO</text>
-          <text class="s01-activity-g s01-activity-num" x="392" y="176" fill="#FF2B2B">33</text>
+          <text class="s01-activity-g s01-activity-num" x="392" y="176" fill="#FF2B2B">34</text>
           <text class="s01-activity-m s01-activity-lab" x="392" y="198" fill="#8C8C85">CURRENT STREAK</text>
           <text class="s01-activity-g s01-activity-num" x="632" y="176" fill="#F2F2EC">54</text>
           <text class="s01-activity-m s01-activity-lab" x="632" y="198" fill="#8C8C85">LONGEST STREAK</text>
-          <text class="s01-activity-g s01-activity-num" x="872" y="176" fill="#F2F2EC">145</text>
+          <text class="s01-activity-g s01-activity-num" x="872" y="176" fill="#F2F2EC">146</text>
           <text class="s01-activity-m s01-activity-lab" x="872" y="198" fill="#8C8C85">ACTIVE DAYS</text>
           <rect x="352" y="146" width="1" height="58" fill="#E9E9E3" opacity=".14" />
           <rect x="592" y="146" width="1" height="58" fill="#E9E9E3" opacity=".14" />
@@ -1155,10 +1155,10 @@
           <rect x="742" y="254" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-08-24: 39 contributions</title>
           </rect>
-          <rect x="742" y="272" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="742" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-08-25: 166 contributions</title>
           </rect>
-          <rect x="742" y="290" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="742" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-08-26: 93 contributions</title>
           </rect>
           <rect x="742" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1173,7 +1173,7 @@
           <rect x="760" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-08-30: 50 contributions</title>
           </rect>
-          <rect x="760" y="254" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="760" y="254" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-08-31: 71 contributions</title>
           </rect>
           <rect x="760" y="272" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1185,10 +1185,10 @@
           <rect x="760" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-03: 54 contributions</title>
           </rect>
-          <rect x="760" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="760" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-04: 88 contributions</title>
           </rect>
-          <rect x="760" y="344" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="760" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-09-05: 146 contributions</title>
           </rect>
           <rect x="778" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1203,13 +1203,13 @@
           <rect x="778" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-09: 15 contributions</title>
           </rect>
-          <rect x="778" y="308" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="778" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-10: 114 contributions</title>
           </rect>
           <rect x="778" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-11: 58 contributions</title>
           </rect>
-          <rect x="778" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="778" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-12: 66 contributions</title>
           </rect>
           <rect x="796" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1218,10 +1218,10 @@
           <rect x="796" y="254" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-14: 58 contributions</title>
           </rect>
-          <rect x="796" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="796" y="272" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-15: 111 contributions</title>
           </rect>
-          <rect x="796" y="290" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="796" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-16: 70 contributions</title>
           </rect>
           <rect x="796" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1230,7 +1230,7 @@
           <rect x="796" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-18: 51 contributions</title>
           </rect>
-          <rect x="796" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="796" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-19: 107 contributions</title>
           </rect>
           <rect x="814" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1245,13 +1245,13 @@
           <rect x="814" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-23: 37 contributions</title>
           </rect>
-          <rect x="814" y="308" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="814" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-24: 74 contributions</title>
           </rect>
-          <rect x="814" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="814" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-25: 114 contributions</title>
           </rect>
-          <rect x="814" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="814" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-09-26: 93 contributions</title>
           </rect>
           <rect x="832" y="236" width="15" height="15" fill="#17171C" class="heatmap-cell">
@@ -1269,10 +1269,10 @@
           <rect x="832" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-01: 16 contributions</title>
           </rect>
-          <rect x="832" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="832" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-02: 109 contributions</title>
           </rect>
-          <rect x="832" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="832" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-03: 102 contributions</title>
           </rect>
           <rect x="850" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1281,7 +1281,7 @@
           <rect x="850" y="254" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-05: 7 contributions</title>
           </rect>
-          <rect x="850" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="850" y="272" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-06: 80 contributions</title>
           </rect>
           <rect x="850" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1302,7 +1302,7 @@
           <rect x="868" y="254" width="15" height="15" fill="#17171C" class="heatmap-cell">
             <title>2026-10-12: 0 contributions</title>
           </rect>
-          <rect x="868" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="868" y="272" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-13: 87 contributions</title>
           </rect>
           <rect x="868" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1311,7 +1311,7 @@
           <rect x="868" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-15: 55 contributions</title>
           </rect>
-          <rect x="868" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="868" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-10-16: 94 contributions</title>
           </rect>
           <rect x="868" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1419,19 +1419,19 @@
           <rect x="958" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-11-20: 41 contributions</title>
           </rect>
-          <rect x="958" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="958" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-11-21: 92 contributions</title>
           </rect>
-          <rect x="976" y="236" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="976" y="236" width="15" height="15" fill="#D1241A" class="heatmap-cell">
             <title>2026-11-22: 354 contributions</title>
           </rect>
-          <rect x="976" y="254" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="976" y="254" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-11-23: 241 contributions</title>
           </rect>
-          <rect x="976" y="272" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="976" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-11-24: 151 contributions</title>
           </rect>
-          <rect x="976" y="290" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="976" y="290" width="15" height="15" fill="#D1241A" class="heatmap-cell">
             <title>2026-11-25: 263 contributions</title>
           </rect>
           <rect x="976" y="308" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
@@ -1440,13 +1440,13 @@
           <rect x="976" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-11-27: 128 contributions</title>
           </rect>
-          <rect x="976" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="976" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-11-28: 119 contributions</title>
           </rect>
-          <rect x="994" y="236" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="994" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-11-29: 104 contributions</title>
           </rect>
-          <rect x="994" y="254" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="994" y="254" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-11-30: 112 contributions</title>
           </rect>
           <rect x="994" y="272" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1458,28 +1458,28 @@
           <rect x="994" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-03: 65 contributions</title>
           </rect>
-          <rect x="994" y="326" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="994" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-04: 158 contributions</title>
           </rect>
-          <rect x="994" y="344" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="994" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-05: 208 contributions</title>
           </rect>
           <rect x="1012" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-06: 29 contributions</title>
           </rect>
-          <rect x="1012" y="254" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="1012" y="254" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-07: 178 contributions</title>
           </rect>
-          <rect x="1012" y="272" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="1012" y="272" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-08: 230 contributions</title>
           </rect>
-          <rect x="1012" y="290" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="1012" y="290" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-09: 239 contributions</title>
           </rect>
-          <rect x="1012" y="308" width="15" height="15" fill="#D1241A" class="heatmap-cell">
+          <rect x="1012" y="308" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-10: 165 contributions</title>
           </rect>
-          <rect x="1012" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="1012" y="326" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-11: 101 contributions</title>
           </rect>
           <rect x="1012" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
@@ -1491,26 +1491,29 @@
           <rect x="1030" y="254" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
             <title>2026-12-14: 554 contributions</title>
           </rect>
-          <rect x="1030" y="272" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="1030" y="272" width="15" height="15" fill="#D1241A" class="heatmap-cell">
             <title>2026-12-15: 257 contributions</title>
           </rect>
-          <rect x="1030" y="290" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="1030" y="290" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-16: 106 contributions</title>
           </rect>
           <rect x="1030" y="308" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-17: 6 contributions</title>
           </rect>
-          <rect x="1030" y="326" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+          <rect x="1030" y="326" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
             <title>2026-12-18: 210 contributions</title>
           </rect>
-          <rect x="1030" y="344" width="15" height="15" fill="#9A1C14" class="heatmap-cell">
+          <rect x="1030" y="344" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-19: 91 contributions</title>
           </rect>
           <rect x="1048" y="236" width="15" height="15" fill="#5C1410" class="heatmap-cell">
             <title>2026-12-20: 51 contributions</title>
           </rect>
-          <rect x="1048" y="254" width="15" height="15" fill="#17171C" class="heatmap-cell">
-            <title>2026-12-21: 0 contributions</title>
+          <rect x="1048" y="254" width="15" height="15" fill="#FF3A2E" class="heatmap-cell">
+            <title>2026-12-21: 492 contributions</title>
+          </rect>
+          <rect x="1048" y="272" width="15" height="15" fill="#17171C" class="heatmap-cell">
+            <title>2026-12-22: 0 contributions</title>
           </rect>
           <text class="s01-activity-m s01-activity-lab" x="935" y="384">LESS</text>
           <rect x="969" y="372" width="15" height="15" fill="#17171C" />
