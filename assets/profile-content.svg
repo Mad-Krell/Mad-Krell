@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="profile-title profile-desc" width="1200" height="1470" viewBox="0 800 1200 1470" role="group">
   <title id="profile-title">Mad Krell — Profile</title>
-  <desc id="profile-desc">Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 001 - Signal. 11,134 contributions in the last 12 months. Current streak: 0 days. Longest streak: 54 days. 150 active days. Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel. Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE. Section 005 — Marks. GitHub achievements: Pull Shark ×4, Pair Extraordinaire ×4, Public Sponsor, Quickdraw, YOLO. Section 006 — Contact. Open to FiveM resource work, interface builds and backend systems. Mad Krell — end of file, 2026.</desc>
+  <desc id="profile-desc">Mad Krell — Profile 001. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 001 - Signal. 11,134 contributions in the last 12 months. Current streak: 0 days. Longest streak: 54 days. 150 active days. Section 002 — Index. Build high-quality FiveM resources. Create modern and responsive UI. Develop scalable backend systems. Contribute to the FiveM community Section 003 — Stack. Core: Lua, TypeScript, JavaScript, C#. Interface: React, Vite, Tailwind, Sass, Figma. Backend: Node.js, Express, MySQL, MariaDB, Redis. FiveM: ESX, QBCore, Qbox, ox_lib, NUI. Ops: Git, Docker, Linux, Cloudflare, Vercel. Section 004 — Work. madkrell.xyz: Personal site and works archive. LIVE. AL SCRIPTS: A collective of six FiveM developers creating original scripts under one brand. Individual work also appears in the FiveM portfolio. OPERATIONAL. TRAVOGEEK APP: The Travogeek experience going mobile — real-time booking, AI-curated itineraries, and offline trip guides. RESEARCH PHASE. Section 005 — Marks. GitHub achievements: Pull Shark ×4, Pair Extraordinaire ×4, Public Sponsor, Quickdraw, YOLO. Section 006 — Contact. Open to FiveM resource work, interface builds and backend systems. Mad Krell — end of file, 2027.</desc>
   <defs>
     <clipPath id="profile-outline">
       <path d="M68,20 H1132 L1160,48 V2452 L1132,2480 H68 L40,2452 V48 Z" />
@@ -329,7 +329,7 @@
           <text class="s02-index-m" x="78" y="272" font-size="9.5" letter-spacing="2.2" fill="#6E6E66">AREA 51</text>
           <rect x="78" y="300" width="56" height="22" rx="11" fill="#0B0B0B" />
           <text class="s02-index-m s02-index-t" x="106" y="315" fill="#E9E9E3" text-anchor="middle">MK</text>
-          <text class="s02-index-m s02-index-t" x="1120" y="72" fill="#E9E9E3" text-anchor="end">2026</text>
+          <text class="s02-index-m s02-index-t" x="1120" y="72" fill="#E9E9E3" text-anchor="end">2027</text>
           <g class="s02-index-row">
             <text class="s02-index-m s02-index-t" x="520" y="124" fill="#FF2B2B">01</text>
             <text class="s02-index-g" x="572" y="126" font-size="19" font-weight="500" fill="#F2F2EC">Build high-quality FiveM resources</text>
@@ -575,7 +575,7 @@
         <rect x="196" y="88" width="26" height="3" fill="#FF2B2B" />
         <text class="footer-g" x="640" y="84" font-size="34" font-weight="700" letter-spacing="3" fill="#F2F2EC" text-anchor="middle">MK</text>
         <text class="footer-m" x="1084" y="62" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">CODE BUILDS WORLDS</text>
-        <text class="footer-m" x="1084" y="78" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">2026</text>
+        <text class="footer-m" x="1084" y="78" font-size="9.5" letter-spacing="2.2" fill="#8C8C85" text-anchor="end">2027</text>
         <g fill="#E9E9E3" opacity=".7">
           <rect x="1106" y="52" width="40" height="2" />
           <rect x="1106" y="58" width="22" height="2" />
